@@ -42,6 +42,39 @@ DESCRIPTION:Amanhã: Prazo final — Programa SIMEC/PAR
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:edital-1056045-encerramento@fundosbrasil
+DTSTAMP:20261031T120000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Prazo final: Fomento ao Setor Agropecuário - Propostas Voluntária
+ s
+DESCRIPTION:Ministério da Agricultura e Pecuária · Programa Transferegov
+  2200020260004\nValor: valor não informado pela fonte\nQuem pode particip
+ ar: Município\nCódigo do programa: 2200020260004. A proposta é cadastra
+ da no Transferegov.br (módulo Discricionárias)\, buscando por esse códi
+ go. É preciso ter cadastro no Transferegov.br e\, para prefeituras e esta
+ dos\, estar em dia no CAUC (serviço do Tesouro Nacional que mostra se o e
+ nte pode receber repasses).\nPágina do edital: https://helloliueunice.git
+ hub.io/Plataforma-Brasil-Brasileiro/editais/fomento-ao-setor-agropecuario-
+ propostas-voluntarias-1056045/\nConfirme data e horário limite no edital 
+ oficial: https://www.gov.br/transferegov/pt-br
+URL:https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/f
+ omento-ao-setor-agropecuario-propostas-voluntarias-1056045/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Faltam 7 dias: Prazo final — Fomento ao Setor Agropecuário -
+  Propostas Voluntárias
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Amanhã: Prazo final — Fomento ao Setor Agropecuário - Propo
+ stas Voluntárias
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:edital-1056079-encerramento@fundosbrasil
 DTSTAMP:20261031T120000Z
 DTSTART;VALUE=DATE:20261231
@@ -71,39 +104,6 @@ ACTION:DISPLAY
 TRIGGER:-P1D
 DESCRIPTION:Amanhã: Prazo final — Programa Nacional de Estradas Rurais -
   PRONER
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:edital-1056107-encerramento@fundosbrasil
-DTSTAMP:20261031T120000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Prazo final: Fomento ao Setor Agropecuário - Proposta Voluntária 
- - Obras de Fomento
-DESCRIPTION:Ministério da Agricultura e Pecuária · Programa Transferegov
-  2200020260018\nValor: valor não informado pela fonte\nQuem pode particip
- ar: Município\nCódigo do programa: 2200020260018. A proposta é cadastra
- da no Transferegov.br (módulo Discricionárias)\, buscando por esse códi
- go. É preciso ter cadastro no Transferegov.br e\, para prefeituras e esta
- dos\, estar em dia no CAUC (serviço do Tesouro Nacional que mostra se o e
- nte pode receber repasses).\nPágina do edital: https://helloliueunice.git
- hub.io/Plataforma-Brasil-Brasileiro/editais/fomento-ao-setor-agropecuario-
- proposta-voluntaria-obras-de-fomento-1056107/\nConfirme data e horário li
- mite no edital oficial: https://www.gov.br/transferegov/pt-br
-URL:https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/f
- omento-ao-setor-agropecuario-proposta-voluntaria-obras-de-fomento-1056107/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:Faltam 7 dias: Prazo final — Fomento ao Setor Agropecuário -
-  Proposta Voluntária - Obras de Fomento
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Amanhã: Prazo final — Fomento ao Setor Agropecuário - Propo
- sta Voluntária - Obras de Fomento
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -141,6 +141,41 @@ DESCRIPTION:Amanhã: Prazo final — Infra-Estrutura Básica – SR(BA) Sup
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:edital-1056401-encerramento@fundosbrasil
+DTSTAMP:20261031T120000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Prazo final: Infra-Estrutura Básica – SR(SP) Superintendência R
+ egional do INCRA de São Paulo– Convênio
+DESCRIPTION:Ministério do Desenvolvimento Agrário e Agricultura Familiar 
+ · Programa Transferegov 2220120260013\nValor: valor não informado pela f
+ onte\nQuem pode participar: Município\nCódigo do programa: 2220120260013
+ . A proposta é cadastrada no Transferegov.br (módulo Discricionárias)\,
+  buscando por esse código. É preciso ter cadastro no Transferegov.br e\,
+  para prefeituras e estados\, estar em dia no CAUC (serviço do Tesouro Na
+ cional que mostra se o ente pode receber repasses).\nPágina do edital: ht
+ tps://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/infra-
+ estrutura-basica-sr-sp-superintendencia-regional-do-incra-de-sao-1056401/\
+ nConfirme data e horário limite no edital oficial: https://www.gov.br/tra
+ nsferegov/pt-br
+URL:https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/i
+ nfra-estrutura-basica-sr-sp-superintendencia-regional-do-incra-de-sao-1056
+ 401/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Faltam 7 dias: Prazo final — Infra-Estrutura Básica – SR(S
+ P) Superintendência Regional do INCRA de São Paulo– Convênio
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Amanhã: Prazo final — Infra-Estrutura Básica – SR(SP) Sup
+ erintendência Regional do INCRA de São Paulo– Convênio
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:edital-1056402-encerramento@fundosbrasil
 DTSTAMP:20261031T120000Z
 DTSTART;VALUE=DATE:20261231
@@ -172,151 +207,6 @@ ACTION:DISPLAY
 TRIGGER:-P1D
 DESCRIPTION:Amanhã: Prazo final — Infra-Estrutura Básica – SR(PR) Sup
  erintendência Regional do INCRA no Paraná– Convênio.
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:edital-1056404-encerramento@fundosbrasil
-DTSTAMP:20261031T120000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Prazo final: Infra-Estrutura Básica – SR(RS) Superintendência R
- egional do INCRA no Rio Grande do Sul– Convênio.
-DESCRIPTION:Ministério do Desenvolvimento Agrário e Agricultura Familiar 
- · Programa Transferegov 2220120260016\nValor: valor não informado pela f
- onte\nQuem pode participar: Município\nCódigo do programa: 2220120260016
- . A proposta é cadastrada no Transferegov.br (módulo Discricionárias)\,
-  buscando por esse código. É preciso ter cadastro no Transferegov.br e\,
-  para prefeituras e estados\, estar em dia no CAUC (serviço do Tesouro Na
- cional que mostra se o ente pode receber repasses).\nPágina do edital: ht
- tps://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/infra-
- estrutura-basica-sr-rs-superintendencia-regional-do-incra-no-rio-1056404/\
- nConfirme data e horário limite no edital oficial: https://www.gov.br/tra
- nsferegov/pt-br
-URL:https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/i
- nfra-estrutura-basica-sr-rs-superintendencia-regional-do-incra-no-rio-1056
- 404/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:Faltam 7 dias: Prazo final — Infra-Estrutura Básica – SR(R
- S) Superintendência Regional do INCRA no Rio Grande do Sul– Convênio.
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Amanhã: Prazo final — Infra-Estrutura Básica – SR(RS) Sup
- erintendência Regional do INCRA no Rio Grande do Sul– Convênio.
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:edital-1056676-encerramento@fundosbrasil
-DTSTAMP:20261031T120000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Prazo final: Fomento ao Setor Agropecuário – Investimento SR(PA)
-  Superintendência Regional do INCRA no Estado do Rio Grande do Sul - SR(1
- 1)Rs– Convênio.
-DESCRIPTION:Ministério do Desenvolvimento Agrário e Agricultura Familiar 
- · Programa Transferegov 2220120260048\nValor: valor não informado pela f
- onte\nQuem pode participar: Município\nCódigo do programa: 2220120260048
- . A proposta é cadastrada no Transferegov.br (módulo Discricionárias)\,
-  buscando por esse código. É preciso ter cadastro no Transferegov.br e\,
-  para prefeituras e estados\, estar em dia no CAUC (serviço do Tesouro Na
- cional que mostra se o ente pode receber repasses).\nPágina do edital: ht
- tps://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/foment
- o-ao-setor-agropecuario-investimento-sr-pa-superintendencia-1056676/\nConf
- irme data e horário limite no edital oficial: https://www.gov.br/transfer
- egov/pt-br
-URL:https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/f
- omento-ao-setor-agropecuario-investimento-sr-pa-superintendencia-1056676/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:Faltam 7 dias: Prazo final — Fomento ao Setor Agropecuário 
- – Investimento SR(PA) Superintendência Regional do INCRA no Estado do R
- io Grande do Sul - SR(11)Rs– Convênio.
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Amanhã: Prazo final — Fomento ao Setor Agropecuário – Inv
- estimento SR(PA) Superintendência Regional do INCRA no Estado do Rio Gran
- de do Sul - SR(11)Rs– Convênio.
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:edital-1056721-encerramento@fundosbrasil
-DTSTAMP:20261031T120000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Prazo final: Recursos Hídricos: Água em Quantidade e Qualidade pa
- ra Sempre — Construção da Barragem Atalaia no Estado do Piauí
-DESCRIPTION:Ministério da Integração e do Desenvolvimento Regional · Pr
- ograma Transferegov 2220320260043 · 2321 · PT 18.544.2321.7G88.0022\nVal
- or: valor não informado pela fonte\nQuem pode participar: Município\nCó
- digo do programa: 2220320260043. A proposta é cadastrada no Transferegov.
- br (módulo Discricionárias)\, buscando por esse código. É preciso ter 
- cadastro no Transferegov.br e\, para prefeituras e estados\, estar em dia 
- no CAUC (serviço do Tesouro Nacional que mostra se o ente pode receber re
- passes).\nPágina do edital: https://helloliueunice.github.io/Plataforma-B
- rasil-Brasileiro/editais/2321-recursos-hidricos-agua-em-quantidade-e-quali
- dade-para-sempre-pt-1056721/\nConfirme data e horário limite no edital of
- icial: https://www.gov.br/transferegov/pt-br
-URL:https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/2
- 321-recursos-hidricos-agua-em-quantidade-e-qualidade-para-sempre-pt-105672
- 1/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:Faltam 7 dias: Prazo final — Recursos Hídricos: Água em Qua
- ntidade e Qualidade para Sempre — Construção da Barragem Atalaia no Es
- tado do Piauí
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Amanhã: Prazo final — Recursos Hídricos: Água em Quantidad
- e e Qualidade para Sempre — Construção da Barragem Atalaia no Estado d
- o Piauí
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:edital-1056725-encerramento@fundosbrasil
-DTSTAMP:20261031T120000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Prazo final: Desenvolvimento Regional e Ordenamento Territorial —
-  Apoio a Projetos de Desenvolvimento Sustentável Local Integrado
-DESCRIPTION:Ministério da Integração e do Desenvolvimento Regional · Pr
- ograma Transferegov 2220320260044 · 2317 · (TED 7AADAF SDR/MIDR) · PT 1
- 5.244.2317.00SX.0001\nValor: valor não informado pela fonte\nQuem pode pa
- rticipar: Município\nCódigo do programa: 2220320260044. A proposta é ca
- dastrada no Transferegov.br (módulo Discricionárias)\, buscando por esse
-  código. É preciso ter cadastro no Transferegov.br e\, para prefeituras 
- e estados\, estar em dia no CAUC (serviço do Tesouro Nacional que mostra 
- se o ente pode receber repasses).\nPágina do edital: https://helloliueuni
- ce.github.io/Plataforma-Brasil-Brasileiro/editais/2317-ted-7aadaf-sdr-midr
- -desenvolvimento-regional-e-ordenamento-1056725/\nConfirme data e horário
-  limite no edital oficial: https://www.gov.br/transferegov/pt-br
-URL:https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/2
- 317-ted-7aadaf-sdr-midr-desenvolvimento-regional-e-ordenamento-1056725/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:Faltam 7 dias: Prazo final — Desenvolvimento Regional e Orden
- amento Territorial — Apoio a Projetos de Desenvolvimento Sustentável Lo
- cal Integrado
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Amanhã: Prazo final — Desenvolvimento Regional e Ordenamento
-  Territorial — Apoio a Projetos de Desenvolvimento Sustentável Local In
- tegrado
 END:VALARM
 END:VEVENT
 END:VCALENDAR

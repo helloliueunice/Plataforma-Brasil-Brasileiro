@@ -2546,8 +2546,8 @@
         "municipio"
       ],
       "abrangencia": "Não informada",
-      "ufCadastro": "SC",
-      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica SC. Confira no programa antes de propor.",
+      "ufCadastro": "AL",
+      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica AL. Confira no programa antes de propor.",
       "moeda": "BRL",
       "valorMax": null,
       "valorNota": "Valores, contrapartida e limites por proposta estão nas regras do programa no Transferegov.br.",
@@ -2560,7 +2560,7 @@
       "link": "https://www.gov.br/transferegov/pt-br",
       "linkNota": "No Transferegov.br, procure o programa pelo código 2629820260001.",
       "fonte": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=55941",
-      "verificadoEm": "2026-11-24",
+      "verificadoEm": "2026-12-02",
       "criterios": [
         {
           "nome": "Estados e munic?pios que tenham realizado o diagn?stico da sua rede educacional e enviado planejamentos para an?lise do FNDE, por meio do m?dulo PAR - SIMEC, visando a melhoria dos indicadores educaci"
@@ -2594,8 +2594,8 @@
         "osc"
       ],
       "abrangencia": "Não informada",
-      "ufCadastro": "AP",
-      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica AP. Confira no programa antes de propor.",
+      "ufCadastro": "SC",
+      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica SC. Confira no programa antes de propor.",
       "moeda": "BRL",
       "valorMax": null,
       "valorNota": "Valores, contrapartida e limites por proposta estão nas regras do programa no Transferegov.br.",
@@ -2608,7 +2608,7 @@
       "link": "https://www.gov.br/transferegov/pt-br",
       "linkNota": "No Transferegov.br, procure o programa pelo código 2629120260001.",
       "fonte": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=55945",
-      "verificadoEm": "2026-11-24",
+      "verificadoEm": "2026-12-02",
       "criterios": [],
       "docsExtras": [
         "Cadastro de quem vai pedir o recurso atualizado no Transferegov.br"
@@ -2638,8 +2638,8 @@
         "osc"
       ],
       "abrangencia": "Não informada",
-      "ufCadastro": "PB",
-      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica PB. Confira no programa antes de propor.",
+      "ufCadastro": "AL",
+      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica AL. Confira no programa antes de propor.",
       "moeda": "BRL",
       "valorMax": null,
       "valorNota": "Valores, contrapartida e limites por proposta estão nas regras do programa no Transferegov.br.",
@@ -2652,7 +2652,7 @@
       "link": "https://www.gov.br/transferegov/pt-br",
       "linkNota": "No Transferegov.br, procure o programa pelo código 2629120260002.",
       "fonte": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=55966",
-      "verificadoEm": "2026-11-24",
+      "verificadoEm": "2026-12-02",
       "criterios": [
         {
           "nome": "Instituições de ensino partícipes do Sistema Universidade Aberta do Brasil (UAB), do Programa de Pós-Graduação stricto sensu para Qualificação de Professores da Rede Pública da Educação Básica (PROEB)"
@@ -2763,7 +2763,8 @@
       "fluxoContinuo": false,
       "origem": "transferegov",
       "codigoPrograma": "5300020260002",
-      "objeto": "As Rotas de Integração Nacional são redes de Arranjos Produtivos Locais - APLs. Os beneficiários da Ação são produtores e população das áreas de abrangência dos Polos das Rotas de Integração Nacional. Poderão ser apoiadas ações de qualificação técnica e gerencial dos atores vinculados às cadeias produtivas apoiadas pela iniciativa Rotas de Integração Nacional (Portaria nº 080/2018-MI): cursos, palestras, capacitações, oficinas, workshop, treinamentos e dias de campo, como: a) Fortalecimento do cooperativismo e associativismo: cursos, palestras, capacitações, oficinas, workshop, treinamentos e "
+      "objeto": "As Rotas de Integração Nacional são redes de Arranjos Produtivos Locais - APLs. Os beneficiários da Ação são produtores e população das áreas de abrangência dos Polos das Rotas de Integração Nacional. Poderão ser apoiadas ações de qualificação técnica e gerencial dos atores vinculados às cadeias produtivas apoiadas pela iniciativa Rotas de Integração Nacional (Portaria nº 080/2018-MI): cursos, palestras, capacitações, oficinas, workshop, treinamentos e dias de campo, como: a) Fortalecimento do cooperativismo e associativismo: cursos, palestras, capacitações, oficinas, workshop, treinamentos e ",
+      "arquivoSaiuEm": "2026-12-02"
     },
     "1055995": {
       "id": 1055995,
@@ -2811,7 +2812,8 @@
       "fluxoContinuo": false,
       "origem": "transferegov",
       "codigoPrograma": "5300020260004",
-      "objeto": "Apoio à implantação de infraestrutura básica, produtiva e social nos municípios da área de abrangência do Programa Calha Norte, compreendendo, de forma não exaustiva, a construção, ampliação ou adequação de obras de infraestrutura viária e produtiva, incluindo pavimentação de vias urbanas e rurais, obras rodoviárias estaduais e municipais, estruturas de engenharia, de apoio à produção sustentável e de integração urbana, a exemplo de orlas públicas em áreas ribeirinhas e costeiras. Abrange, ainda, a aquisição de máquinas, equipamentos, veículos e outros bens permanentes de interesse público; o "
+      "objeto": "Apoio à implantação de infraestrutura básica, produtiva e social nos municípios da área de abrangência do Programa Calha Norte, compreendendo, de forma não exaustiva, a construção, ampliação ou adequação de obras de infraestrutura viária e produtiva, incluindo pavimentação de vias urbanas e rurais, obras rodoviárias estaduais e municipais, estruturas de engenharia, de apoio à produção sustentável e de integração urbana, a exemplo de orlas públicas em áreas ribeirinhas e costeiras. Abrange, ainda, a aquisição de máquinas, equipamentos, veículos e outros bens permanentes de interesse público; o ",
+      "arquivoSaiuEm": "2026-12-02"
     },
     "1056045": {
       "id": 1056045,
@@ -2824,15 +2826,15 @@
       "tags": [
         "Transferegov",
         "Transferência voluntária",
-        "Convênio"
+        "Contrato de repasse"
       ],
-      "modalidade": "Convênio",
+      "modalidade": "Contrato de repasse",
       "publico": [
-        "estado"
+        "municipio"
       ],
       "abrangencia": "Não informada",
-      "ufCadastro": "MG",
-      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica MG. Confira no programa antes de propor.",
+      "ufCadastro": "RR",
+      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica RR. Confira no programa antes de propor.",
       "moeda": "BRL",
       "valorMax": null,
       "valorNota": "Valores, contrapartida e limites por proposta estão nas regras do programa no Transferegov.br.",
@@ -2845,7 +2847,7 @@
       "link": "https://www.gov.br/transferegov/pt-br",
       "linkNota": "No Transferegov.br, procure o programa pelo código 2200020260004.",
       "fonte": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56045",
-      "verificadoEm": "2026-11-24",
+      "verificadoEm": "2026-12-02",
       "criterios": [
         {
           "nome": "A seleção da proposta de trabalho será feita mediante a verificação da concordância do objeto pretendido com o enquadramento do programa, juntamente com a existência de dotação e disponibilidade orçam"
@@ -2879,8 +2881,8 @@
         "osc"
       ],
       "abrangencia": "Não informada",
-      "ufCadastro": "AC",
-      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica AC. Confira no programa antes de propor.",
+      "ufCadastro": "SP",
+      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica SP. Confira no programa antes de propor.",
       "moeda": "BRL",
       "valorMax": null,
       "valorNota": "Valores, contrapartida e limites por proposta estão nas regras do programa no Transferegov.br.",
@@ -2893,7 +2895,7 @@
       "link": "https://www.gov.br/transferegov/pt-br",
       "linkNota": "No Transferegov.br, procure o programa pelo código 2200020260005.",
       "fonte": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56046",
-      "verificadoEm": "2026-11-24",
+      "verificadoEm": "2026-12-02",
       "criterios": [
         {
           "nome": "A seleção da proposta de trabalho será feita mediante a verificação da concordância do objeto pretendido com o enquadramento do programa, juntamente com a existência de dotação e disponibilidade orçam"
@@ -2927,8 +2929,8 @@
         "municipio"
       ],
       "abrangencia": "Não informada",
-      "ufCadastro": "ES",
-      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica ES. Confira no programa antes de propor.",
+      "ufCadastro": "RS",
+      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica RS. Confira no programa antes de propor.",
       "moeda": "BRL",
       "valorMax": null,
       "valorNota": "Valores, contrapartida e limites por proposta estão nas regras do programa no Transferegov.br.",
@@ -2941,7 +2943,7 @@
       "link": "https://www.gov.br/transferegov/pt-br",
       "linkNota": "No Transferegov.br, procure o programa pelo código 2200020260006.",
       "fonte": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56079",
-      "verificadoEm": "2026-11-24",
+      "verificadoEm": "2026-12-02",
       "criterios": [
         {
           "nome": "As propostas apresentadas no âmbito do Programa Nacional de Estradas Rurais – PRONER serão analisadas e priorizadas conforme os critérios técnicos estabelecidos na Portaria MAPA nº 915, de 1º de junho"
@@ -3003,7 +3005,8 @@
       "fluxoContinuo": false,
       "origem": "transferegov",
       "codigoPrograma": "2200020260018",
-      "objeto": "O programa tem como objetivo principal o apoio e incentivo ao desenvolvimento do setor agropecuário, por meio de investimentos em infraestrutura. As ações contempladas incluem: Execução de obras e serviços de engenharia civil, incluindo: Construções e ampliações de edificações de interesse coletivo voltadas à agropecuária; Reformas de estruturas existentes; Obras de irrigação e outras intervenções de infraestrutura rural. Obras de Fomento à agroindústria, por meio do incentivo à transformação e beneficiamento de produtos agropecuários (de origem vegetal ou animal), com foco na geração de valor"
+      "objeto": "O programa tem como objetivo principal o apoio e incentivo ao desenvolvimento do setor agropecuário, por meio de investimentos em infraestrutura. As ações contempladas incluem: Execução de obras e serviços de engenharia civil, incluindo: Construções e ampliações de edificações de interesse coletivo voltadas à agropecuária; Reformas de estruturas existentes; Obras de irrigação e outras intervenções de infraestrutura rural. Obras de Fomento à agroindústria, por meio do incentivo à transformação e beneficiamento de produtos agropecuários (de origem vegetal ou animal), com foco na geração de valor",
+      "arquivoSaiuEm": "2026-12-02"
     },
     "1056156": {
       "id": 1056156,
@@ -3069,11 +3072,11 @@
       ],
       "modalidade": "Convênio",
       "publico": [
-        "osc"
+        "estado"
       ],
       "abrangencia": "Não informada",
-      "ufCadastro": "GO",
-      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica GO. Confira no programa antes de propor.",
+      "ufCadastro": "MS",
+      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica MS. Confira no programa antes de propor.",
       "moeda": "BRL",
       "valorMax": null,
       "valorNota": "Valores, contrapartida e limites por proposta estão nas regras do programa no Transferegov.br.",
@@ -3081,12 +3084,12 @@
       "publicadoEm": "2026-05-03",
       "abertura": "2026-03-10",
       "encerramento": "2026-12-31",
-      "prazoNota": "Código do programa: 2629120260003. A proposta é cadastrada no Transferegov.br (módulo Discricionárias), buscando por esse código. É preciso ter cadastro no Transferegov.br.",
+      "prazoNota": "Código do programa: 2629120260003. A proposta é cadastrada no Transferegov.br (módulo Discricionárias), buscando por esse código. É preciso ter cadastro no Transferegov.br e, para prefeituras e estados, estar em dia no CAUC (serviço do Tesouro Nacional que mostra se o ente pode receber repasses).",
       "resumo": "Fomentar exclusivamente as ações promovidas pela Diretoria de Articulação e Inovação em Educação Aberta (DIEA) da Capes, especialmente: - a indução do aprimoramento, da proposição e da disseminação de tecnologias inovadoras nos contextos educacionais, por meio de programas estratégicos na educação superior e na educação profissional e tecnológica; - a disseminação de tecnologias educacionais inovadoras com vistas ao aprimoramento dos profissionais da educação básica e demais agentes públicos.",
       "link": "https://www.gov.br/transferegov/pt-br",
       "linkNota": "No Transferegov.br, procure o programa pelo código 2629120260003.",
       "fonte": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56385",
-      "verificadoEm": "2026-11-24",
+      "verificadoEm": "2026-12-02",
       "criterios": [
         {
           "nome": "Instituições de ensino partícipes do Programa de Pós-Graduação stricto sensu para Qualificação de Professores da Rede Pública da Educação Básica (PROEB), e dos projetos especiais voltados para a inova"
@@ -3120,8 +3123,8 @@
         "estado"
       ],
       "abrangencia": "Não informada",
-      "ufCadastro": "PR",
-      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica PR. Confira no programa antes de propor.",
+      "ufCadastro": "PI",
+      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica PI. Confira no programa antes de propor.",
       "moeda": "BRL",
       "valorMax": null,
       "valorNota": "Valores, contrapartida e limites por proposta estão nas regras do programa no Transferegov.br.",
@@ -3134,7 +3137,7 @@
       "link": "https://www.gov.br/transferegov/pt-br",
       "linkNota": "No Transferegov.br, procure o programa pelo código 2629120260004.",
       "fonte": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56386",
-      "verificadoEm": "2026-11-24",
+      "verificadoEm": "2026-12-02",
       "criterios": [
         {
           "nome": "Instituições de ensino partícipes do Sistema Universidade Aberta do Brasil (UAB)."
@@ -3214,7 +3217,7 @@
       ],
       "modalidade": "Convênio",
       "publico": [
-        "estado"
+        "municipio"
       ],
       "abrangencia": "SP",
       "ufs": [
@@ -3232,7 +3235,7 @@
       "link": "https://www.gov.br/transferegov/pt-br",
       "linkNota": "No Transferegov.br, procure o programa pelo código 2220120260013.",
       "fonte": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56401",
-      "verificadoEm": "2026-11-24",
+      "verificadoEm": "2026-12-02",
       "criterios": [
         {
           "nome": "A Superintendência Regional do Incra no Estado tem autonomia operacional em sua área de jurisdição, sendo de sua competência e responsabilidade julgar a pertinência e a oportunidade acerca da prioriza"
@@ -3312,7 +3315,7 @@
       ],
       "modalidade": "Convênio",
       "publico": [
-        "municipio"
+        "estado"
       ],
       "abrangencia": "RS",
       "ufs": [
@@ -3330,7 +3333,7 @@
       "link": "https://www.gov.br/transferegov/pt-br",
       "linkNota": "No Transferegov.br, procure o programa pelo código 2220120260016.",
       "fonte": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56404",
-      "verificadoEm": "2026-11-19",
+      "verificadoEm": "2026-12-02",
       "criterios": [
         {
           "nome": "A Superintendência Regional do Incra no Estado tem autonomia operacional em sua área de jurisdição, sendo de sua competência e responsabilidade julgar a pertinência e a oportunidade acerca da prioriza"
@@ -3481,7 +3484,8 @@
       "fluxoContinuo": false,
       "origem": "transferegov",
       "codigoPrograma": "5300020260036",
-      "objeto": "A Ação atende a projetos para o Desenvolvimento Sustentável constantes no Manual de Ações do MIDR: aquisição de máquinas e equipamentos de apoio à produção; desenvolvimento e implantação de tecnologias sustentáveis e inovadoras de apoio à produção; obras de pavimentação de estradas vicinais destinadas à integração com rodovias estaduais e municipais; obras de pavimentação de rodovias estaduais e municipais destinadas ao escoamento produtivo; implantação de infraestrutura produtiva e obras complementares; desenvolvimento e implantação de tecnologias sustentáveis e inovadoras de apoio à produção"
+      "objeto": "A Ação atende a projetos para o Desenvolvimento Sustentável constantes no Manual de Ações do MIDR: aquisição de máquinas e equipamentos de apoio à produção; desenvolvimento e implantação de tecnologias sustentáveis e inovadoras de apoio à produção; obras de pavimentação de estradas vicinais destinadas à integração com rodovias estaduais e municipais; obras de pavimentação de rodovias estaduais e municipais destinadas ao escoamento produtivo; implantação de infraestrutura produtiva e obras complementares; desenvolvimento e implantação de tecnologias sustentáveis e inovadoras de apoio à produção",
+      "arquivoSaiuEm": "2026-12-02"
     },
     "1056676": {
       "id": 1056676,
@@ -3530,7 +3534,8 @@
       "fluxoContinuo": false,
       "origem": "transferegov",
       "codigoPrograma": "2220120260048",
-      "objeto": "Promover, incentivar e supervisionar a produção agrícola e pecuária, com o emprego de técnicas que possibilitem conjugar maior produtividade com melhoria da qualidade de vida das famílias assentadas. Inclui, ainda, as ações destinadas a garantir o abastecimento e escoamento de produtos agropecuários e de incentivo ao cooperativismo rural."
+      "objeto": "Promover, incentivar e supervisionar a produção agrícola e pecuária, com o emprego de técnicas que possibilitem conjugar maior produtividade com melhoria da qualidade de vida das famílias assentadas. Inclui, ainda, as ações destinadas a garantir o abastecimento e escoamento de produtos agropecuários e de incentivo ao cooperativismo rural.",
+      "arquivoSaiuEm": "2026-12-02"
     },
     "1056721": {
       "id": 1056721,
@@ -3547,7 +3552,7 @@
       ],
       "modalidade": "Convênio",
       "publico": [
-        "municipio"
+        "estado"
       ],
       "abrangencia": "Não informada",
       "ufCadastro": "PI",
@@ -3564,7 +3569,7 @@
       "link": "https://www.gov.br/transferegov/pt-br",
       "linkNota": "No Transferegov.br, procure o programa pelo código 2220320260043.",
       "fonte": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56721",
-      "verificadoEm": "2026-11-14",
+      "verificadoEm": "2026-12-02",
       "criterios": [],
       "docsExtras": [
         "Cadastro de quem vai pedir o recurso atualizado no Transferegov.br"
@@ -3591,7 +3596,7 @@
       ],
       "modalidade": "Convênio",
       "publico": [
-        "municipio"
+        "estado"
       ],
       "abrangencia": "Não informada",
       "ufCadastro": "AL",
@@ -3608,7 +3613,7 @@
       "link": "https://www.gov.br/transferegov/pt-br",
       "linkNota": "No Transferegov.br, procure o programa pelo código 2220320260044.",
       "fonte": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56725",
-      "verificadoEm": "2026-11-20",
+      "verificadoEm": "2026-12-02",
       "criterios": [],
       "docsExtras": [
         "Cadastro de quem vai pedir o recurso atualizado no Transferegov.br"
@@ -3666,7 +3671,8 @@
       "fluxoContinuo": false,
       "origem": "transferegov",
       "codigoPrograma": "4400020260013",
-      "objeto": "O objetivo do presente edital é a seleção de redes multi-institucionais para implementação de núcleos de desenvolvimento da sociobioeconomia na Amazônia-Prospera Amazônia, para submissão de projetos ao Fundo Amazônia, gerido pelo BNDES."
+      "objeto": "O objetivo do presente edital é a seleção de redes multi-institucionais para implementação de núcleos de desenvolvimento da sociobioeconomia na Amazônia-Prospera Amazônia, para submissão de projetos ao Fundo Amazônia, gerido pelo BNDES.",
+      "arquivoSaiuEm": "2026-12-02"
     },
     "1056835": {
       "id": 1056835,
@@ -3923,8 +3929,8 @@
         "estado"
       ],
       "abrangencia": "Não informada",
-      "ufCadastro": "MA",
-      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica MA. Confira no programa antes de propor.",
+      "ufCadastro": "MG",
+      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica MG. Confira no programa antes de propor.",
       "moeda": "BRL",
       "valorMax": null,
       "valorNota": "Valores, contrapartida e limites por proposta estão nas regras do programa no Transferegov.br.",
@@ -3937,7 +3943,7 @@
       "link": "https://www.gov.br/transferegov/pt-br",
       "linkNota": "No Transferegov.br, procure o programa pelo código 2629120260008.",
       "fonte": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56876",
-      "verificadoEm": "2026-11-24",
+      "verificadoEm": "2026-12-02",
       "criterios": [
         {
           "nome": "Instituições de ensino partícipes das ações promovidas pela Diretoria de Educação a Distância (DED) da CAPES em parceria com a Secretaria de Educação Básica (SEB) do Ministério da Educação (MEC) para "
@@ -4198,6 +4204,54 @@
       "objeto": "Objetivo Geral: Fortalecer ações assistenciais à saúde das pessoas privadas de liberdade do sistema penitenciário dos Estados e do Distrito Federal por meio do aparelhamento dos espaços de saúde prisional das unidades básicas de saúde no âmbito das unidades penais.Objetivos Específicos: Viabilizar o aparelhamento dos espaços de saúde prisional em todas as unidades penais das Unidades Federativas; Viabilizar a aquisição de insumos de saúde de consumo diretamente relacionados às ações e aos serviços de saúde desenvolvidos nos espaços de saúde prisional, indispensáveis à execução do objeto aprova",
       "arquivoSaiuEm": "2026-11-28"
     },
+    "1056886": {
+      "id": 1056886,
+      "numero": "Programa Transferegov 3000020260029",
+      "titulo": "Projeto Cuidamê - Cuidado Integrado e Atenção às Mulheres e Seus Filhos, Destinado ao Fortalecimento da Atuação Conjunta da Senappen com As Defensorias Públicas Estaduais",
+      "instituicao": "Ministério da Justiça e Segurança Pública",
+      "agencia": null,
+      "procedencia": "nacional",
+      "tema": "Segurança",
+      "tags": [
+        "Transferegov",
+        "Transferência voluntária",
+        "Convênio"
+      ],
+      "modalidade": "Convênio",
+      "publico": [
+        "estado"
+      ],
+      "abrangencia": "Não informada",
+      "ufCadastro": "DF",
+      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica DF. Confira no programa antes de propor.",
+      "moeda": "BRL",
+      "valorMax": null,
+      "valorNota": "Valores, contrapartida e limites por proposta estão nas regras do programa no Transferegov.br.",
+      "contrapartida": "Conforme a Lei de Diretrizes Orçamentárias (LDO) e as regras do programa",
+      "publicadoEm": "2026-11-25",
+      "abertura": "2026-11-26",
+      "encerramento": "2026-12-06",
+      "prazoNota": "Código do programa: 3000020260029. A proposta é cadastrada no Transferegov.br (módulo Discricionárias), buscando por esse código. É preciso ter cadastro no Transferegov.br e, para prefeituras e estados, estar em dia no CAUC (serviço do Tesouro Nacional que mostra se o ente pode receber repasses).",
+      "resumo": "O objeto desta Chamada Pública constitui-se na apresentação de propostas destinadas ao fortalecimento da atuação conjunta entre a SENAPPEN e as Defensorias Públicas Estaduais nas áreas de Execução Penal e da Infância, para a oferta de atendimento jurídico e multidisciplinar às mulheres privadas de liberdade, em especial gestantes, parturientes, lactantes e a seus filhos e filhas, inclusive aqueles que se encontram em ambiente extramuros, mediante articulação com a rede de políticas públicas, com os seguintes grupos prioritários:Mulheres em prisão provisória com filhos de até 12 (doze) anos de ",
+      "link": "https://www.gov.br/transferegov/pt-br",
+      "linkNota": "No Transferegov.br, procure o programa pelo código 3000020260029.",
+      "fonte": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56886",
+      "verificadoEm": "2026-12-02",
+      "criterios": [
+        {
+          "nome": "O processo de seleção das propostas será realizado em duas etapas: Habilitação e Classificação, conforme item 8 do Edital."
+        }
+      ],
+      "docsExtras": [
+        "Cadastro de quem vai pedir o recurso atualizado no Transferegov.br"
+      ],
+      "fonteRecurso": "publico",
+      "tipoValor": "nao-informado",
+      "fluxoContinuo": false,
+      "origem": "transferegov",
+      "codigoPrograma": "3000020260029",
+      "objeto": "O objeto desta Chamada Pública constitui-se na apresentação de propostas destinadas ao fortalecimento da atuação conjunta entre a SENAPPEN e as Defensorias Públicas Estaduais nas áreas de Execução Penal e da Infância, para a oferta de atendimento jurídico e multidisciplinar às mulheres privadas de liberdade, em especial gestantes, parturientes, lactantes e a seus filhos e filhas, inclusive aqueles que se encontram em ambiente extramuros, mediante articulação com a rede de políticas públicas, com os seguintes grupos prioritários:Mulheres em prisão provisória com filhos de até 12 (doze) anos de "
+    },
     "1056890": {
       "id": 1056890,
       "numero": "Programa Transferegov 3000020260030",
@@ -4244,7 +4298,56 @@
       "fluxoContinuo": false,
       "origem": "transferegov",
       "codigoPrograma": "3000020260030",
-      "objeto": "Objetivo Geral:Fortalecer ações de proteção à saúde e qualidade de vida do servidor do sistema penitenciário dos Estados e do Distrito Federal por meio da Implementação ou Ampliação dos Núcleos de Atenção à Saúde do Servidor Penitenciário (NASSP) e estruturas congêneres.Objetivos Específicos:Operacionalizar o NASSP em todas as Unidades Federativas; Fortalecer e aprimorar as ações de promoção de saúde e qualidade de vida no trabalho do servidor do sistema penitenciário; Coordenar e articular ações de promoção e proteção à saúde dos servidores penitenciários junto à rede de saúde pública, estabe"
+      "objeto": "Objetivo Geral:Fortalecer ações de proteção à saúde e qualidade de vida do servidor do sistema penitenciário dos Estados e do Distrito Federal por meio da Implementação ou Ampliação dos Núcleos de Atenção à Saúde do Servidor Penitenciário (NASSP) e estruturas congêneres.Objetivos Específicos:Operacionalizar o NASSP em todas as Unidades Federativas; Fortalecer e aprimorar as ações de promoção de saúde e qualidade de vida no trabalho do servidor do sistema penitenciário; Coordenar e articular ações de promoção e proteção à saúde dos servidores penitenciários junto à rede de saúde pública, estabe",
+      "arquivoSaiuEm": "2026-12-02"
+    },
+    "1056916": {
+      "id": 1056916,
+      "numero": "Programa Transferegov 3000020260031",
+      "titulo": "Implantação e Fortalecimento das Centrais de Regulação de Vagas (Crv) - 2026",
+      "instituicao": "Ministério da Justiça e Segurança Pública",
+      "agencia": null,
+      "procedencia": "nacional",
+      "tema": "Segurança",
+      "tags": [
+        "Transferegov",
+        "Transferência voluntária",
+        "Convênio"
+      ],
+      "modalidade": "Convênio",
+      "publico": [
+        "estado"
+      ],
+      "abrangencia": "Não informada",
+      "ufCadastro": "RS",
+      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica RS. Confira no programa antes de propor.",
+      "moeda": "BRL",
+      "valorMax": null,
+      "valorNota": "Valores, contrapartida e limites por proposta estão nas regras do programa no Transferegov.br.",
+      "contrapartida": "Conforme a Lei de Diretrizes Orçamentárias (LDO) e as regras do programa",
+      "publicadoEm": "2026-11-24",
+      "abertura": "2026-11-24",
+      "encerramento": "2026-12-04",
+      "prazoNota": "Código do programa: 3000020260031. A proposta é cadastrada no Transferegov.br (módulo Discricionárias), buscando por esse código. É preciso ter cadastro no Transferegov.br e, para prefeituras e estados, estar em dia no CAUC (serviço do Tesouro Nacional que mostra se o ente pode receber repasses).",
+      "resumo": "O presente Programa tem como objetivo selecionar propostas voltadas à expansão da Estratégia Nacional de Regulação de Vagas financiada pelo Fundo Penitenciário Nacional (FUNPEN), com foco no fortalecimento e ampliação das Centrais de Regulação de Vagas (CRV). Busca-se promover a qualificação e a ampliação dos serviços por meio da constituição de equipes multidisciplinares especializadas, com vistas ao fortalecimento da gestão da ocupação prisional, ao monitoramento permanente da capacidade instalada das unidades penais, à prevenção e redução da superlotação carcerária e à qualificação dos flux",
+      "link": "https://www.gov.br/transferegov/pt-br",
+      "linkNota": "No Transferegov.br, procure o programa pelo código 3000020260031.",
+      "fonte": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56916",
+      "verificadoEm": "2026-12-02",
+      "criterios": [
+        {
+          "nome": "Não há."
+        }
+      ],
+      "docsExtras": [
+        "Cadastro de quem vai pedir o recurso atualizado no Transferegov.br"
+      ],
+      "fonteRecurso": "publico",
+      "tipoValor": "nao-informado",
+      "fluxoContinuo": false,
+      "origem": "transferegov",
+      "codigoPrograma": "3000020260031",
+      "objeto": "O presente Programa tem como objetivo selecionar propostas voltadas à expansão da Estratégia Nacional de Regulação de Vagas financiada pelo Fundo Penitenciário Nacional (FUNPEN), com foco no fortalecimento e ampliação das Centrais de Regulação de Vagas (CRV). Busca-se promover a qualificação e a ampliação dos serviços por meio da constituição de equipes multidisciplinares especializadas, com vistas ao fortalecimento da gestão da ocupação prisional, ao monitoramento permanente da capacidade instalada das unidades penais, à prevenção e redução da superlotação carcerária e à qualificação dos flux"
     }
   }
 }

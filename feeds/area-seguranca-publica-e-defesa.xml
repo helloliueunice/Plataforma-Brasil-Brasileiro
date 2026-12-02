@@ -2,12 +2,29 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>Radar Fomento — editais de Segurança Pública e Defesa</title>
-  <link>https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/</link>
+  <link>https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/area/seguranca-publica-e-defesa/</link>
   <atom:link href="https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/feeds/area-seguranca-publica-e-defesa.xml" rel="self" type="application/rss+xml"/>
   <description>Editais com inscrições abertas ou previstas (editais de Segurança Pública e Defesa), com link para a fonte oficial. Confirme sempre no edital oficial.</description>
   <language>pt-BR</language>
   <ttl>720</ttl>
   <lastBuildDate>Sat, 31 Oct 2026 15:00:00 GMT</lastBuildDate>
-
+  <item>
+    <title>Projeto Cuidamê - Cuidado Integrado e Atenção às Mulheres e Seus Filhos, Destinado ao Fortalecimento da Atuação Conjunta da Senappen com As Defensorias Públicas Estaduais — Ministério da Justiça e Segurança Pública</title>
+    <link>https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/projeto-cuidame-cuidado-integrado-e-atencao-as-mulheres-e-seus-filhos-1056886/</link>
+    <guid isPermaLink="true">https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/projeto-cuidame-cuidado-integrado-e-atencao-as-mulheres-e-seus-filhos-1056886/</guid>
+    <pubDate>Wed, 25 Nov 2026 15:00:00 GMT</pubDate>
+    <category>Segurança Pública e Defesa</category>
+    <category>Governo do estado</category>
+    <description>Programa Transferegov 3000020260029. valor não informado pela fonte · Governo do estado · inscrições de 26/11/2026 a 06/12/2026. O objeto desta Chamada Pública constitui-se na apresentação de propostas destinadas ao fortalecimento da atuação conjunta entre a SENAPPEN e as Defensorias Públicas Estaduais nas áreas de Execução Penal e da Infância, para a oferta de atendimento jurídico e multidisciplinar às mulheres privadas de liberdade, em especial gestantes, parturientes, lactantes e a seus filhos e filhas, inclusive aqueles que se encontram em ambiente extramuros, mediante articulação com a rede de políticas públicas, com os seguintes grupos prioritários:Mulheres em prisão provisória com filhos de até 12 (doze) anos de</description>
+  </item>
+  <item>
+    <title>Implantação e Fortalecimento das Centrais de Regulação de Vagas (Crv) - 2026 — Ministério da Justiça e Segurança Pública</title>
+    <link>https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/implantacao-e-fortalecimento-das-centrais-de-regulacao-de-vagas-crv-1056916/</link>
+    <guid isPermaLink="true">https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/implantacao-e-fortalecimento-das-centrais-de-regulacao-de-vagas-crv-1056916/</guid>
+    <pubDate>Tue, 24 Nov 2026 15:00:00 GMT</pubDate>
+    <category>Segurança Pública e Defesa</category>
+    <category>Governo do estado</category>
+    <description>Programa Transferegov 3000020260031. valor não informado pela fonte · Governo do estado · inscrições de 24/11/2026 a 04/12/2026. O presente Programa tem como objetivo selecionar propostas voltadas à expansão da Estratégia Nacional de Regulação de Vagas financiada pelo Fundo Penitenciário Nacional (FUNPEN), com foco no fortalecimento e ampliação das Centrais de Regulação de Vagas (CRV). Busca-se promover a qualificação e a ampliação dos serviços por meio da constituição de equipes multidisciplinares especializadas, com vistas ao fortalecimento da gestão da ocupação prisional, ao monitoramento permanente da capacidade instalada das unidades penais, à prevenção e redução da superlotação carcerária e à qualificação dos flux</description>
+  </item>
 </channel>
 </rss>

@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Fomento//Prazos de editais//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Projeto Cuidamê - Cuidado Integrado e Atenção às Mulheres
+ … — Radar Fomento
+NAME:Projeto Cuidamê - Cuidado Integrado e Atenção às Mulheres… — R
+ adar Fomento
+X-WR-CALDESC:Prazos de Projeto Cuidamê - Cuidado Integrado e Atenção às
+  Mulheres e Seus Filhos\, Destinado ao Fortalecimento da Atuação Conjunt
+ a da Senappen com As Defensorias Públicas Estaduais (Ministério da Justi
+ ça e Segurança Pública). Confirme sempre no edital oficial.
+DESCRIPTION:Prazos de Projeto Cuidamê - Cuidado Integrado e Atenção às 
+ Mulheres e Seus Filhos\, Destinado ao Fortalecimento da Atuação Conjunta
+  da Senappen com As Defensorias Públicas Estaduais (Ministério da Justi
+ ça e Segurança Pública). Confirme sempre no edital oficial.
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:edital-1056886-encerramento@fundosbrasil
+DTSTAMP:20261031T120000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Prazo final: Projeto Cuidamê - Cuidado Integrado e Atenção às M
+ ulheres e Seus Filhos\, Destinado ao Fortalecimento da Atuação Conjunta 
+ da Senappen com As Defensorias Públicas Estaduais
+DESCRIPTION:Ministério da Justiça e Segurança Pública · Programa Trans
+ feregov 3000020260029\nValor: valor não informado pela fonte\nQuem pode p
+ articipar: Governo do estado\nCódigo do programa: 3000020260029. A propos
+ ta é cadastrada no Transferegov.br (módulo Discricionárias)\, buscando 
+ por esse código. É preciso ter cadastro no Transferegov.br e\, para pref
+ eituras e estados\, estar em dia no CAUC (serviço do Tesouro Nacional que
+  mostra se o ente pode receber repasses).\nPágina do edital: https://hell
+ oliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/projeto-cuidame-
+ cuidado-integrado-e-atencao-as-mulheres-e-seus-filhos-1056886/\nConfirme d
+ ata e horário limite no edital oficial: https://www.gov.br/transferegov/p
+ t-br
+URL:https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/p
+ rojeto-cuidame-cuidado-integrado-e-atencao-as-mulheres-e-seus-filhos-10568
+ 86/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Faltam 7 dias: Prazo final — Projeto Cuidamê - Cuidado Integ
+ rado e Atenção às Mulheres e Seus Filhos\, Destinado ao Fortalecimento 
+ da Atuação Conjunta da Senappen com As Defensorias Públicas Estaduais
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Amanhã: Prazo final — Projeto Cuidamê - Cuidado Integrado e
+  Atenção às Mulheres e Seus Filhos\, Destinado ao Fortalecimento da Atu
+ ação Conjunta da Senappen com As Defensorias Públicas Estaduais
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Fomento//Prazos de editais//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Implantação e Fortalecimento das Centrais de Regulação de
+ … — Radar Fomento
+NAME:Implantação e Fortalecimento das Centrais de Regulação de… — R
+ adar Fomento
+X-WR-CALDESC:Prazos de Implantação e Fortalecimento das Centrais de Regul
+ ação de Vagas (Crv) - 2026 (Ministério da Justiça e Segurança Públic
+ a). Confirme sempre no edital oficial.
+DESCRIPTION:Prazos de Implantação e Fortalecimento das Centrais de Regula
+ ção de Vagas (Crv) - 2026 (Ministério da Justiça e Segurança Pública
+ ). Confirme sempre no edital oficial.
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:edital-1056916-encerramento@fundosbrasil
+DTSTAMP:20261031T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Prazo final: Implantação e Fortalecimento das Centrais de Regula
+ ção de Vagas (Crv) - 2026
+DESCRIPTION:Ministério da Justiça e Segurança Pública · Programa Trans
+ feregov 3000020260031\nValor: valor não informado pela fonte\nQuem pode p
+ articipar: Governo do estado\nCódigo do programa: 3000020260031. A propos
+ ta é cadastrada no Transferegov.br (módulo Discricionárias)\, buscando 
+ por esse código. É preciso ter cadastro no Transferegov.br e\, para pref
+ eituras e estados\, estar em dia no CAUC (serviço do Tesouro Nacional que
+  mostra se o ente pode receber repasses).\nPágina do edital: https://hell
+ oliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/implantacao-e-fo
+ rtalecimento-das-centrais-de-regulacao-de-vagas-crv-1056916/\nConfirme dat
+ a e horário limite no edital oficial: https://www.gov.br/transferegov/pt-
+ br
+URL:https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/i
+ mplantacao-e-fortalecimento-das-centrais-de-regulacao-de-vagas-crv-1056916
+ /
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Faltam 7 dias: Prazo final — Implantação e Fortalecimento d
+ as Centrais de Regulação de Vagas (Crv) - 2026
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Amanhã: Prazo final — Implantação e Fortalecimento das Cen
+ trais de Regulação de Vagas (Crv) - 2026
+END:VALARM
+END:VEVENT
+END:VCALENDAR
