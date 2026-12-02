@@ -17,34 +17,6 @@ X-WR-TIMEZONE:America/Sao_Paulo
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:edital-1056755-encerramento@fundosbrasil
-DTSTAMP:20261031T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Prazo final: Prospera Amazônia
-DESCRIPTION:Ministério do Meio Ambiente · Programa Transferegov 440002026
- 0013\nValor: valor não informado pela fonte\nQuem pode participar: ONG/as
- sociação\nCódigo do programa: 4400020260013. A proposta é cadastrada n
- o Transferegov.br (módulo Discricionárias)\, buscando por esse código. 
- É preciso ter cadastro no Transferegov.br.\nPágina do edital: https://he
- lloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/prospera-amazo
- nia-1056755/\nConfirme data e horário limite no edital oficial: https://w
- ww.gov.br/transferegov/pt-br
-URL:https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/p
- rospera-amazonia-1056755/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:Faltam 7 dias: Prazo final — Prospera Amazônia
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Amanhã: Prazo final — Prospera Amazônia
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:edital-114-encerramento@fundosbrasil
 DTSTAMP:20261031T120000Z
 DTSTART;VALUE=DATE:20261202
