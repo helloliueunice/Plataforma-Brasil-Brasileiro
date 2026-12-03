@@ -1162,25 +1162,91 @@
       "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChcZj9jhjwsELDb6Sfwfe\"}"
     },
     "https://casa.org.br/chamadas/transicao-energetica-justa-fortalecendo-e-aplicando-salvaguardas-sociais-e-ambientais/": {
-      "em": "2026-12-02",
+      "em": "2026-12-03",
       "fonte": "fundo-casa",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chepitec78RCqKRdPe7zm\"}"
     },
     "https://casa.org.br/chamadas/reconstruir-rs-apoio-a-resiliencia-climatica-e-reconstrucao-comunitaria/": {
-      "em": "2026-12-02",
+      "em": "2026-12-03",
       "fonte": "fundo-casa",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChepiwMpYTEDhRUTpQvKF\"}"
     },
     "https://casa.org.br/chamadas/fortalecendo-juventudes-no-enfrentamento-ao-racismo-ambiental/": {
-      "em": "2026-12-02",
+      "em": "2026-12-03",
+      "fonte": "fundo-casa",
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChepiyyaZmT78wJbUaeyH\"}"
+    },
+    "https://casa.org.br/chamadas/defensores-ambientais-vozes-pela-acao-climatica/": {
+      "em": "2026-12-03",
       "fonte": "fundo-casa",
       "resultado": "erro",
       "tentativas": 2
     },
-    "https://casa.org.br/chamadas/defensores-ambientais-vozes-pela-acao-climatica/": {
-      "em": "2026-12-02",
+    "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/chamada-publica-cnpq-N-39-2026": {
+      "em": "2026-12-03",
+      "fonte": "cnpq",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://casa.org.br/chamadas/transicao-energetica-justa-e-fortalecimento-da-pesca-artesanal/": {
+      "em": "2026-12-03",
+      "fonte": "fundo-casa",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://casa.org.br/chamadas/amazonia-viva-fortalecendo-a-autonomia-e-resiliencia-dos-povos-da-floresta/": {
+      "em": "2026-12-03",
+      "fonte": "fundo-casa",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://casa.org.br/chamadas/comunicacao-comunitaria-e-direitos-humanos-fortalecimento-de-organizacoes-coletivos-e-redes-de-comunicacao-comunitaria-e-popular/": {
+      "em": "2026-12-03",
+      "fonte": "fundo-casa",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://casa.org.br/chamadas/resiliencia-climatica-e-equidade-de-genero-fortalecendo-comunidades-para-promocao-da-inclusao-e-diversidade/": {
+      "em": "2026-12-03",
+      "fonte": "fundo-casa",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://casa.org.br/chamadas/amazonia-resiliente-ii-fortalecimento-de-organizacoes-locais-e-de-populacoes-tradicionais-povos-da-floresta/": {
+      "em": "2026-12-03",
+      "fonte": "fundo-casa",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://casa.org.br/chamadas/apoio-a-grupos-de-base-no-enfrentamento-de-emergencias-climaticas-provocadas-a-partir-dos-incendios-florestais-3/": {
+      "em": "2026-12-03",
+      "fonte": "fundo-casa",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://casa.org.br/chamadas/fortalecendo-a-autonomia-e-resiliencia-dos-povos-indigenas-apoio-ao-enfrentamento-de-incendios-florestais-e-monitoramento-territorial-na-amazonia/": {
+      "em": "2026-12-03",
+      "fonte": "fundo-casa",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://casa.org.br/chamadas/fortalecimento-comunitario-e-defesa-de-direitos-territoriais-no-matopiba/": {
+      "em": "2026-12-03",
+      "fonte": "fundo-casa",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://casa.org.br/chamadas/fortalecendo-a-autonomia-e-resiliencia-dos-povos-das-florestas/": {
+      "em": "2026-12-03",
+      "fonte": "fundo-casa",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://casa.org.br/chamadas/educacao-para-o-bem-viver-apoio-as-comunidades-indigenas-pela-equidade-na-educacao/": {
+      "em": "2026-12-03",
       "fonte": "fundo-casa",
       "resultado": "erro",
       "tentativas": 1
@@ -1248,8 +1314,8 @@
       "em": "2026-11-04"
     },
     "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamada-publica-cnpq-N-31-2026": {
-      "hash": "a7c5abb54c1c835f",
-      "em": "2026-10-31"
+      "hash": "b8dda9d1c350e30b",
+      "em": "2026-12-03"
     },
     "https://fapes.es.gov.br/media/Editais/EDITAL_FAPES_N%C2%BA_01.2026_TCC_EMPREENDEDOR_INOVADOR-2.pdf": {
       "hash": "4ed717773fc583af",
@@ -1317,6 +1383,16 @@
     }
   },
   "execucoes": [
+    {
+      "em": "2026-12-03",
+      "fontes": 14,
+      "linksNovos": 45,
+      "candidatos": 0,
+      "descartados": 0,
+      "erros": 19,
+      "pulados": 0,
+      "chamadasApi": 15
+    },
     {
       "em": "2026-12-02",
       "fontes": 14,
@@ -1601,16 +1677,6 @@
       "em": "2026-11-03",
       "fontes": 14,
       "linksNovos": 264,
-      "candidatos": 0,
-      "descartados": 0,
-      "erros": 18,
-      "pulados": 0,
-      "chamadasApi": 15
-    },
-    {
-      "em": "2026-11-02",
-      "fontes": 14,
-      "linksNovos": 278,
       "candidatos": 0,
       "descartados": 0,
       "erros": 18,
