@@ -15,8 +15,9 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:edital-1055992-encerramento@fundosbrasil
 DTSTAMP:20261031T120000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SEQUENCE:1
 SUMMARY:Prazo final: Rotas de Integração Nacional
 DESCRIPTION:Ministério da Integração e do Desenvolvimento Regional · Pr
  ograma Transferegov 5300020260002 · Ação 214S\nValor: valor não inform
