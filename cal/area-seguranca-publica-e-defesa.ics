@@ -88,4 +88,39 @@ DESCRIPTION:Amanhã: Prazo final — Projeto Cuidamê - Cuidado Integrado e
  ação Conjunta da Senappen com As Defensorias Públicas Estaduais
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:edital-1055950-encerramento@fundosbrasil
+DTSTAMP:20261031T120000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Prazo final: Senasp - Dicricionária - 21BQ - Piauí - Construção
+  do Núcleo Regional de Polícia Científica (Floriano - PI)
+DESCRIPTION:Ministério da Justiça e Segurança Pública · Programa Trans
+ feregov 3000020260005\nValor: valor não informado pela fonte\nQuem pode p
+ articipar: Governo do estado\nCódigo do programa: 3000020260005. A propos
+ ta é cadastrada no Transferegov.br (módulo Discricionárias)\, buscando 
+ por esse código. É preciso ter cadastro no Transferegov.br e\, para pref
+ eituras e estados\, estar em dia no CAUC (serviço do Tesouro Nacional que
+  mostra se o ente pode receber repasses).\nPágina do edital: https://hell
+ oliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/senasp-dicricion
+ aria-21bq-piaui-construcao-do-nucleo-regional-de-1055950/\nConfirme data e
+  horário limite no edital oficial: https://www.gov.br/transferegov/pt-br
+URL:https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/s
+ enasp-dicricionaria-21bq-piaui-construcao-do-nucleo-regional-de-1055950/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Faltam 7 dias: Prazo final — Senasp - Dicricionária - 21BQ -
+  Piauí - Construção do Núcleo Regional de Polícia Científica (Floria
+ no - PI)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Amanhã: Prazo final — Senasp - Dicricionária - 21BQ - Piau
+ í - Construção do Núcleo Regional de Polícia Científica (Floriano - 
+ PI)
+END:VALARM
+END:VEVENT
 END:VCALENDAR
