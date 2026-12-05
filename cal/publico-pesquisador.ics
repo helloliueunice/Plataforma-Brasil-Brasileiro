@@ -13,67 +13,6 @@ X-WR-TIMEZONE:America/Sao_Paulo
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:edital-105-encerramento@fundosbrasil
-DTSTAMP:20261031T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Prazo final: Auxílio à Promoção de Eventos Científicos\, Tecno
- lógicos e de Inovação (ARC)
-DESCRIPTION:CNPq · Chamada CNPq nº 34/2026\nValor: até R$ 200\,0 mil p
- or proposta\nQuem pode participar: Pesquisador(a)\, Universidade ou instit
- uto\nAté 23h59 (Brasília). Resultado preliminar em 15/03/2027.\nPágina 
- do edital: https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/e
- ditais/auxilio-a-promocao-de-eventos-cientificos-tecnologicos-e-de-inovaca
- o-105/\nConfirme data e horário limite no edital oficial: https://www.gov
- .br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-34-2026
- /chamada-publica-cnpq-N-34-2026
-URL:https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/a
- uxilio-a-promocao-de-eventos-cientificos-tecnologicos-e-de-inovacao-105/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:Faltam 7 dias: Prazo final — Auxílio à Promoção de Evento
- s Científicos\, Tecnológicos e de Inovação (ARC)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Amanhã: Prazo final — Auxílio à Promoção de Eventos Cien
- tíficos\, Tecnológicos e de Inovação (ARC)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:edital-109-encerramento@fundosbrasil
-DTSTAMP:20261031T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Pré-proposta: BIOTA – Síntese e Transformação
-DESCRIPTION:FAPESP · Chamada FAPESP nº 57/2026\nValor: total de R$ 15\,0
-  mi no edital\nQuem pode participar: Pesquisador(a)\nAtenção: consulta 
- de elegibilidade e pré-proposta por e-mail (biota@fapesp.br) até 04/12/2
- 026\; só quem for considerado elegível submete a proposta completa no SA
- Ge até 22/02/2027. Uma proposta por pesquisador\, em um único eixo (Sín
- tese ou Transformação).\nPágina do edital: https://helloliueunice.githu
- b.io/Plataforma-Brasil-Brasileiro/editais/biota-sintese-e-transformacao-10
- 9/\nConfirme data e horário limite no edital oficial: https://fapesp.br/1
- 8456
-URL:https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/b
- iota-sintese-e-transformacao-109/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:Faltam 7 dias: Pré-proposta — BIOTA – Síntese e Transform
- ação
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Amanhã: Pré-proposta — BIOTA – Síntese e Transformação
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:edital-106-encerramento@fundosbrasil
 DTSTAMP:20261031T120000Z
 DTSTART;VALUE=DATE:20261211
