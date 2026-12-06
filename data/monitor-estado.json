@@ -1246,34 +1246,94 @@
       "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chj6AGWTzCvbs1HXTj3Pp\"}"
     },
     "https://casa.org.br/chamadas/educacao-para-o-bem-viver-apoio-as-comunidades-indigenas-pela-equidade-na-educacao/": {
-      "em": "2026-12-05",
+      "em": "2026-12-06",
       "fonte": "fundo-casa",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChkyZUk1KtGPWZhLvzKvP\"}"
     },
     "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/chamada-publica-cnpq-N-27-2026": {
-      "em": "2026-12-05",
+      "em": "2026-12-06",
       "fonte": "cnpq",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChkyZ3BboxPE6QwNagpqF\"}"
     },
     "https://www.faperj.br/rp/downloads/Edital_FAPERJ_N%C2%BA_37_2026_%E2%80%93_Bolsa_de_P%C3%B3s-Doutorado_S%C3%AAnior_(PDS).pdf": {
-      "em": "2026-12-05",
+      "em": "2026-12-06",
       "fonte": "faperj",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChkyZDp5DNJHqHiTYJcQ6\"}"
     },
     "https://www.faperj.br/rp/downloads/Edital_FAPERJ_N%C2%BA_38_2026_%E2%80%93_Programa_Apoio_%C3%A0_Institui%C3%A7%C3%A3o_Estadual_de_Educa%C3%A7%C3%A3o_Superior_a_Dist%C3%A2ncia_e_Divulga%C3%A7%C3%A3o_Cient%C3%ADfica_%E2%80%93_CECIERJ_%E2%80%93_CEDERJ.pdf": {
-      "em": "2026-12-05",
+      "em": "2026-12-06",
       "fonte": "faperj",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChkyZK5aAoU2BimsvrpEM\"}"
     },
     "https://www.faperj.br/rp/downloads/Edital_FAPERJ_N%C2%BA_39_2026_%E2%80%93_Programa_de_Apoio_%C3%A0_Melhoria_da_Infraestrutura_dos_Polos_%E2%80%93_CECIERJ_-_CEDERJ.pdf": {
-      "em": "2026-12-05",
+      "em": "2026-12-06",
       "fonte": "faperj",
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChkyZPFrMJd5KvJg5KpaY\"}"
+    },
+    "https://casa.org.br/chamadas/fortalecendo-comunidades-para-conservacao-e-revitalizacao-da-mata-atlantica-e-resiliencia-climatica/": {
+      "em": "2026-12-06",
+      "fonte": "fundo-casa",
       "resultado": "erro",
-      "tentativas": 2
+      "tentativas": 1
+    },
+    "https://casa.org.br/chamadas/mulheres-liderando-a-acao-climatica-2023/": {
+      "em": "2026-12-06",
+      "fonte": "fundo-casa",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://casa.org.br/chamadas/fortalecimento-dos-direitos-territoriais-frente-a-megaprojetos-de-energia/": {
+      "em": "2026-12-06",
+      "fonte": "fundo-casa",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://casa.org.br/chamadas/fortalecendo-comunidades-na-busca-por-direitos-socioambientais-justica-climatica-e-de-genero/": {
+      "em": "2026-12-06",
+      "fonte": "fundo-casa",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://casa.org.br/chamadas/amazonia-resiliente-fortalecimento-de-organizacoes-de-base-comunitaria-locais-e-indigenas/": {
+      "em": "2026-12-06",
+      "fonte": "fundo-casa",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://casa.org.br/chamadas/apoio-a-grupos-de-base-no-enfrentamento-de-emergencias-climaticas-provocadas-a-partir-dos-incendios-florestais-2/": {
+      "em": "2026-12-06",
+      "fonte": "fundo-casa",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://casa.org.br/chamadas/sistema-produtivos-resilientes-economia-sustentavel-e-soberania-alimentar-no-para-e-maranhao/": {
+      "em": "2026-12-06",
+      "fonte": "fundo-casa",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://casa.org.br/chamadas/fortalecimento-da-autonomia-de-organizacoes-comunitarias/": {
+      "em": "2026-12-06",
+      "fonte": "fundo-casa",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://casa.org.br/chamadas/fortalecendo-comunidades-em-seus-direitos-territoriais-energias-renovaveis/": {
+      "em": "2026-12-06",
+      "fonte": "fundo-casa",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://casa.org.br/chamadas/fortalecimento-de-projetos-de-desenvolvimento-verde-e-inclusivos-na-bacia-do-sao-francisco/": {
+      "em": "2026-12-06",
+      "fonte": "fundo-casa",
+      "resultado": "erro",
+      "tentativas": 1
     }
   },
   "paginas": {
@@ -1407,6 +1467,16 @@
     }
   },
   "execucoes": [
+    {
+      "em": "2026-12-06",
+      "fontes": 14,
+      "linksNovos": 36,
+      "candidatos": 0,
+      "descartados": 0,
+      "erros": 20,
+      "pulados": 0,
+      "chamadasApi": 15
+    },
     {
       "em": "2026-12-05",
       "fontes": 14,
@@ -1694,16 +1764,6 @@
       "candidatos": 0,
       "descartados": 0,
       "erros": 18,
-      "pulados": 0,
-      "chamadasApi": 15
-    },
-    {
-      "em": "2026-11-05",
-      "fontes": 14,
-      "linksNovos": 266,
-      "candidatos": 0,
-      "descartados": 0,
-      "erros": 19,
       "pulados": 0,
       "chamadasApi": 15
     }
