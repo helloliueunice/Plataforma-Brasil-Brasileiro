@@ -1276,94 +1276,94 @@
       "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChkyZPFrMJd5KvJg5KpaY\"}"
     },
     "https://casa.org.br/chamadas/fortalecendo-comunidades-para-conservacao-e-revitalizacao-da-mata-atlantica-e-resiliencia-climatica/": {
-      "em": "2026-12-07",
+      "em": "2026-12-08",
       "fonte": "fundo-casa",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chq1sYppSWDRZwnRkLdLo\"}"
     },
     "https://casa.org.br/chamadas/mulheres-liderando-a-acao-climatica-2023/": {
-      "em": "2026-12-07",
+      "em": "2026-12-08",
       "fonte": "fundo-casa",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chq1sboQjtUeTMMg7XvNF\"}"
     },
     "https://casa.org.br/chamadas/fortalecimento-dos-direitos-territoriais-frente-a-megaprojetos-de-energia/": {
-      "em": "2026-12-07",
+      "em": "2026-12-08",
       "fonte": "fundo-casa",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chq1sejma1C2wnaXsQNiX\"}"
     },
     "https://casa.org.br/chamadas/fortalecendo-comunidades-na-busca-por-direitos-socioambientais-justica-climatica-e-de-genero/": {
-      "em": "2026-12-07",
+      "em": "2026-12-08",
       "fonte": "fundo-casa",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chq1shespbEf7dZA6mG4r\"}"
     },
     "https://casa.org.br/chamadas/amazonia-resiliente-fortalecimento-de-organizacoes-de-base-comunitaria-locais-e-indigenas/": {
-      "em": "2026-12-07",
+      "em": "2026-12-08",
       "fonte": "fundo-casa",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chq1skiBbBheQvxfvhqYL\"}"
     },
     "https://casa.org.br/chamadas/apoio-a-grupos-de-base-no-enfrentamento-de-emergencias-climaticas-provocadas-a-partir-dos-incendios-florestais-2/": {
-      "em": "2026-12-07",
+      "em": "2026-12-08",
       "fonte": "fundo-casa",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chq1soytYwPJqdGqqWypb\"}"
     },
     "https://casa.org.br/chamadas/sistema-produtivos-resilientes-economia-sustentavel-e-soberania-alimentar-no-para-e-maranhao/": {
-      "em": "2026-12-07",
+      "em": "2026-12-08",
       "fonte": "fundo-casa",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chq1ssSkG1gUV3pHurkXK\"}"
     },
     "https://casa.org.br/chamadas/fortalecimento-da-autonomia-de-organizacoes-comunitarias/": {
-      "em": "2026-12-07",
+      "em": "2026-12-08",
       "fonte": "fundo-casa",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chq1svRqJC1zG2mre2iDn\"}"
     },
     "https://casa.org.br/chamadas/fortalecendo-comunidades-em-seus-direitos-territoriais-energias-renovaveis/": {
-      "em": "2026-12-07",
+      "em": "2026-12-08",
       "fonte": "fundo-casa",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chq1syqiW9tBjQ2BoqigU\"}"
     },
     "https://casa.org.br/chamadas/fortalecimento-de-projetos-de-desenvolvimento-verde-e-inclusivos-na-bacia-do-sao-francisco/": {
-      "em": "2026-12-07",
+      "em": "2026-12-08",
+      "fonte": "fundo-casa",
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chq1t2hcRdfkMJUq8qYEt\"}"
+    },
+    "https://www.gov.br/palmares/pt-br/acesso-a-informacao/Como_inscrever_propostas_em_um_edital___Palmares.pdf/@@display-file/file": {
+      "em": "2026-12-08",
+      "fonte": "palmares",
+      "resultado": "erro",
+      "tentativas": 2
+    },
+    "https://casa.org.br/chamadas/apoio-a-iniciativas-culturais-dos-povos-indigenas-na-amazonia-brasileira/": {
+      "em": "2026-12-08",
       "fonte": "fundo-casa",
       "resultado": "erro",
       "tentativas": 2
     },
-    "https://www.gov.br/palmares/pt-br/acesso-a-informacao/Como_inscrever_propostas_em_um_edital___Palmares.pdf/@@display-file/file": {
-      "em": "2026-12-07",
-      "fonte": "palmares",
-      "resultado": "erro",
-      "tentativas": 1
-    },
-    "https://casa.org.br/chamadas/apoio-a-iniciativas-culturais-dos-povos-indigenas-na-amazonia-brasileira/": {
-      "em": "2026-12-07",
-      "fonte": "fundo-casa",
-      "resultado": "erro",
-      "tentativas": 1
-    },
     "https://casa.org.br/chamadas/apoio-a-comunidades-quilombolas-no-enfrentamento-dos-impactos-causados-pela-covid/": {
-      "em": "2026-12-07",
+      "em": "2026-12-08",
       "fonte": "fundo-casa",
       "resultado": "erro",
-      "tentativas": 1
+      "tentativas": 2
     },
     "https://casa.org.br/chamadas/apoio-a-grupos-de-base-no-enfrentamento-de-emergencias-climaticas-provocadas-a-partir-dos-incendios-florestais/": {
-      "em": "2026-12-07",
+      "em": "2026-12-08",
       "fonte": "fundo-casa",
       "resultado": "erro",
-      "tentativas": 1
+      "tentativas": 2
     },
     "https://casa.org.br/chamadas/apoio-a-grupos-de-base-no-enfrentamento-da-covid-19-programa-fortalecendo-comunidades/": {
-      "em": "2026-12-07",
+      "em": "2026-12-08",
       "fonte": "fundo-casa",
       "resultado": "erro",
-      "tentativas": 1
+      "tentativas": 2
     }
   },
   "paginas": {
@@ -1428,8 +1428,8 @@
       "em": "2026-11-04"
     },
     "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamada-publica-cnpq-N-31-2026": {
-      "hash": "b9d9090d6b35a5b7",
-      "em": "2026-12-07"
+      "hash": "e759821cd865920b",
+      "em": "2026-12-08"
     },
     "https://fapes.es.gov.br/media/Editais/EDITAL_FAPES_N%C2%BA_01.2026_TCC_EMPREENDEDOR_INOVADOR-2.pdf": {
       "hash": "4ed717773fc583af",
@@ -1497,6 +1497,16 @@
     }
   },
   "execucoes": [
+    {
+      "em": "2026-12-08",
+      "fontes": 14,
+      "linksNovos": 32,
+      "candidatos": 0,
+      "descartados": 0,
+      "erros": 19,
+      "pulados": 0,
+      "chamadasApi": 15
+    },
     {
       "em": "2026-12-07",
       "fontes": 14,
@@ -1779,16 +1789,6 @@
     },
     {
       "em": "2026-11-08",
-      "fontes": 14,
-      "linksNovos": 255,
-      "candidatos": 0,
-      "descartados": 0,
-      "erros": 18,
-      "pulados": 0,
-      "chamadasApi": 15
-    },
-    {
-      "em": "2026-11-07",
       "fontes": 14,
       "linksNovos": 255,
       "candidatos": 0,
