@@ -17,37 +17,6 @@ X-WR-TIMEZONE:America/Sao_Paulo
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:edital-113-encerramento@fundosbrasil
-DTSTAMP:20261031T120000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Prazo final: COOPERAMAIS Tecnologia – ICTs com cooperativas da ag
- ricultura familiar
-DESCRIPTION:Finep · Chamada Pública MCTI/Finep/FNDCT – CT-Agro\nValor: 
- até R$ 15\,0 mi\nQuem pode participar: Universidade ou instituto\nAté 
- 08/12/2026\, 18h\, pelo sistema SISGON. Cada ICT pode ser executora princi
- pal de uma só proposta. O projeto deve partir de TRL 3 ou superior (elimi
- natório).\nPágina do edital: https://helloliueunice.github.io/Plataforma
- -Brasil-Brasileiro/editais/cooperamais-tecnologia-icts-com-cooperativas-da
- -agricultura-familiar-113/\nConfirme data e horário limite no edital ofic
- ial: https://www.finep.gov.br/e/chamada-publica/222684/1060260
-URL:https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/c
- ooperamais-tecnologia-icts-com-cooperativas-da-agricultura-familiar-113/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:Faltam 7 dias: Prazo final — COOPERAMAIS Tecnologia – ICTs 
- com cooperativas da agricultura familiar
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Amanhã: Prazo final — COOPERAMAIS Tecnologia – ICTs com co
- operativas da agricultura familiar
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:edital-1056045-encerramento@fundosbrasil
 DTSTAMP:20261031T120000Z
 DTSTART;VALUE=DATE:20261231
