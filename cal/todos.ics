@@ -402,39 +402,6 @@ DESCRIPTION:Amanhã: Prazo final — Implementação de Infraestrutura Bás
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:edital-1056045-encerramento@fundosbrasil
-DTSTAMP:20261031T120000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Prazo final: Fomento ao Setor Agropecuário - Propostas Voluntária
- s
-DESCRIPTION:Ministério da Agricultura e Pecuária · Programa Transferegov
-  2200020260004\nValor: valor não informado pela fonte\nQuem pode particip
- ar: Município\nCódigo do programa: 2200020260004. A proposta é cadastra
- da no Transferegov.br (módulo Discricionárias)\, buscando por esse códi
- go. É preciso ter cadastro no Transferegov.br e\, para prefeituras e esta
- dos\, estar em dia no CAUC (serviço do Tesouro Nacional que mostra se o e
- nte pode receber repasses).\nPágina do edital: https://helloliueunice.git
- hub.io/Plataforma-Brasil-Brasileiro/editais/fomento-ao-setor-agropecuario-
- propostas-voluntarias-1056045/\nConfirme data e horário limite no edital 
- oficial: https://www.gov.br/transferegov/pt-br
-URL:https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/f
- omento-ao-setor-agropecuario-propostas-voluntarias-1056045/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:Faltam 7 dias: Prazo final — Fomento ao Setor Agropecuário -
-  Propostas Voluntárias
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Amanhã: Prazo final — Fomento ao Setor Agropecuário - Propo
- stas Voluntárias
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:edital-1056046-encerramento@fundosbrasil
 DTSTAMP:20261031T120000Z
 DTSTART;VALUE=DATE:20261231
@@ -500,39 +467,6 @@ DESCRIPTION:Amanhã: Prazo final — Programa Nacional de Estradas Rurais -
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:edital-1056107-encerramento@fundosbrasil
-DTSTAMP:20261031T120000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Prazo final: Fomento ao Setor Agropecuário - Proposta Voluntária 
- - Obras de Fomento
-DESCRIPTION:Ministério da Agricultura e Pecuária · Programa Transferegov
-  2200020260018\nValor: valor não informado pela fonte\nQuem pode particip
- ar: Município\nCódigo do programa: 2200020260018. A proposta é cadastra
- da no Transferegov.br (módulo Discricionárias)\, buscando por esse códi
- go. É preciso ter cadastro no Transferegov.br e\, para prefeituras e esta
- dos\, estar em dia no CAUC (serviço do Tesouro Nacional que mostra se o e
- nte pode receber repasses).\nPágina do edital: https://helloliueunice.git
- hub.io/Plataforma-Brasil-Brasileiro/editais/fomento-ao-setor-agropecuario-
- proposta-voluntaria-obras-de-fomento-1056107/\nConfirme data e horário li
- mite no edital oficial: https://www.gov.br/transferegov/pt-br
-URL:https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/f
- omento-ao-setor-agropecuario-proposta-voluntaria-obras-de-fomento-1056107/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:Faltam 7 dias: Prazo final — Fomento ao Setor Agropecuário -
-  Proposta Voluntária - Obras de Fomento
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Amanhã: Prazo final — Fomento ao Setor Agropecuário - Propo
- sta Voluntária - Obras de Fomento
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:edital-1056385-encerramento@fundosbrasil
 DTSTAMP:20261031T120000Z
 DTSTART;VALUE=DATE:20261231
@@ -540,14 +474,15 @@ DTEND;VALUE=DATE:20270101
 SUMMARY:Prazo final: Ações da Diretoria de Articulação e Inovação em 
  Educação Aberta (DIEA) da Capes - Proeb e Inovação Tecnológica
 DESCRIPTION:Ministério da Educação · Programa Transferegov 262912026000
- 3\nValor: valor não informado pela fonte\nQuem pode participar: ONG/assoc
- iação\nCódigo do programa: 2629120260003. A proposta é cadastrada no T
- ransferegov.br (módulo Discricionárias)\, buscando por esse código. É 
- preciso ter cadastro no Transferegov.br.\nPágina do edital: https://hello
- liueunice.github.io/Plataforma-Brasil-Brasileiro/editais/acoes-da-diretori
- a-de-articulacao-e-inovacao-em-educacao-aberta-diea-1056385/\nConfirme dat
- a e horário limite no edital oficial: https://www.gov.br/transferegov/pt-
- br
+ 3\nValor: valor não informado pela fonte\nQuem pode participar: Governo d
+ o estado\nCódigo do programa: 2629120260003. A proposta é cadastrada no 
+ Transferegov.br (módulo Discricionárias)\, buscando por esse código. É
+  preciso ter cadastro no Transferegov.br e\, para prefeituras e estados\, 
+ estar em dia no CAUC (serviço do Tesouro Nacional que mostra se o ente po
+ de receber repasses).\nPágina do edital: https://helloliueunice.github.io
+ /Plataforma-Brasil-Brasileiro/editais/acoes-da-diretoria-de-articulacao-e-
+ inovacao-em-educacao-aberta-diea-1056385/\nConfirme data e horário limite
+  no edital oficial: https://www.gov.br/transferegov/pt-br
 URL:https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/a
  coes-da-diretoria-de-articulacao-e-inovacao-em-educacao-aberta-diea-105638
  5/
@@ -575,14 +510,15 @@ DTEND;VALUE=DATE:20270101
 SUMMARY:Prazo final: Ações da Diretoria de Articulação e Inovação em 
  Educação Aberta (DIEA) da Capes - Sistema Uab
 DESCRIPTION:Ministério da Educação · Programa Transferegov 262912026000
- 4\nValor: valor não informado pela fonte\nQuem pode participar: ONG/assoc
- iação\nCódigo do programa: 2629120260004. A proposta é cadastrada no T
- ransferegov.br (módulo Discricionárias)\, buscando por esse código. É 
- preciso ter cadastro no Transferegov.br.\nPágina do edital: https://hello
- liueunice.github.io/Plataforma-Brasil-Brasileiro/editais/acoes-da-diretori
- a-de-articulacao-e-inovacao-em-educacao-aberta-diea-1056386/\nConfirme dat
- a e horário limite no edital oficial: https://www.gov.br/transferegov/pt-
- br
+ 4\nValor: valor não informado pela fonte\nQuem pode participar: Municípi
+ o\nCódigo do programa: 2629120260004. A proposta é cadastrada no Transfe
+ regov.br (módulo Discricionárias)\, buscando por esse código. É precis
+ o ter cadastro no Transferegov.br e\, para prefeituras e estados\, estar e
+ m dia no CAUC (serviço do Tesouro Nacional que mostra se o ente pode rece
+ ber repasses).\nPágina do edital: https://helloliueunice.github.io/Plataf
+ orma-Brasil-Brasileiro/editais/acoes-da-diretoria-de-articulacao-e-inovaca
+ o-em-educacao-aberta-diea-1056386/\nConfirme data e horário limite no edi
+ tal oficial: https://www.gov.br/transferegov/pt-br
 URL:https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/a
  coes-da-diretoria-de-articulacao-e-inovacao-em-educacao-aberta-diea-105638
  6/
@@ -643,15 +579,15 @@ SUMMARY:Prazo final: Infra-Estrutura Básica – SR(SP) Superintendência R
  egional do INCRA de São Paulo– Convênio
 DESCRIPTION:Ministério do Desenvolvimento Agrário e Agricultura Familiar 
  · Programa Transferegov 2220120260013\nValor: valor não informado pela f
- onte\nQuem pode participar: Município\nCódigo do programa: 2220120260013
- . A proposta é cadastrada no Transferegov.br (módulo Discricionárias)\,
-  buscando por esse código. É preciso ter cadastro no Transferegov.br e\,
-  para prefeituras e estados\, estar em dia no CAUC (serviço do Tesouro Na
- cional que mostra se o ente pode receber repasses).\nPágina do edital: ht
- tps://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/infra-
- estrutura-basica-sr-sp-superintendencia-regional-do-incra-de-sao-1056401/\
- nConfirme data e horário limite no edital oficial: https://www.gov.br/tra
- nsferegov/pt-br
+ onte\nQuem pode participar: Governo do estado\nCódigo do programa: 222012
+ 0260013. A proposta é cadastrada no Transferegov.br (módulo Discricioná
+ rias)\, buscando por esse código. É preciso ter cadastro no Transferegov
+ .br e\, para prefeituras e estados\, estar em dia no CAUC (serviço do Tes
+ ouro Nacional que mostra se o ente pode receber repasses).\nPágina do edi
+ tal: https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais
+ /infra-estrutura-basica-sr-sp-superintendencia-regional-do-incra-de-sao-10
+ 56401/\nConfirme data e horário limite no edital oficial: https://www.gov
+ .br/transferegov/pt-br
 URL:https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/i
  nfra-estrutura-basica-sr-sp-superintendencia-regional-do-incra-de-sao-1056
  401/
@@ -712,15 +648,15 @@ SUMMARY:Prazo final: Infra-Estrutura Básica – SR(RS) Superintendência R
  egional do INCRA no Rio Grande do Sul– Convênio.
 DESCRIPTION:Ministério do Desenvolvimento Agrário e Agricultura Familiar 
  · Programa Transferegov 2220120260016\nValor: valor não informado pela f
- onte\nQuem pode participar: Município\nCódigo do programa: 2220120260016
- . A proposta é cadastrada no Transferegov.br (módulo Discricionárias)\,
-  buscando por esse código. É preciso ter cadastro no Transferegov.br e\,
-  para prefeituras e estados\, estar em dia no CAUC (serviço do Tesouro Na
- cional que mostra se o ente pode receber repasses).\nPágina do edital: ht
- tps://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/infra-
- estrutura-basica-sr-rs-superintendencia-regional-do-incra-no-rio-1056404/\
- nConfirme data e horário limite no edital oficial: https://www.gov.br/tra
- nsferegov/pt-br
+ onte\nQuem pode participar: Governo do estado\nCódigo do programa: 222012
+ 0260016. A proposta é cadastrada no Transferegov.br (módulo Discricioná
+ rias)\, buscando por esse código. É preciso ter cadastro no Transferegov
+ .br e\, para prefeituras e estados\, estar em dia no CAUC (serviço do Tes
+ ouro Nacional que mostra se o ente pode receber repasses).\nPágina do edi
+ tal: https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais
+ /infra-estrutura-basica-sr-rs-superintendencia-regional-do-incra-no-rio-10
+ 56404/\nConfirme data e horário limite no edital oficial: https://www.gov
+ .br/transferegov/pt-br
 URL:https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/i
  nfra-estrutura-basica-sr-rs-superintendencia-regional-do-incra-no-rio-1056
  404/
@@ -736,41 +672,6 @@ ACTION:DISPLAY
 TRIGGER:-P1D
 DESCRIPTION:Amanhã: Prazo final — Infra-Estrutura Básica – SR(RS) Sup
  erintendência Regional do INCRA no Rio Grande do Sul– Convênio.
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:edital-1056567-encerramento@fundosbrasil
-DTSTAMP:20261031T120000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SEQUENCE:1
-SUMMARY:Prazo final: Apoio a Projetos de Desenvolvimento Sustentável Local
-  Integrado
-DESCRIPTION:Ministério da Integração e do Desenvolvimento Regional · Pr
- ograma Transferegov 5300020260036 · Ação 00SX\nValor: valor não inform
- ado pela fonte\nQuem pode participar: Município\nCódigo do programa: 530
- 0020260036. A proposta é cadastrada no Transferegov.br (módulo Discricio
- nárias)\, buscando por esse código. É preciso ter cadastro no Transfere
- gov.br e\, para prefeituras e estados\, estar em dia no CAUC (serviço do 
- Tesouro Nacional que mostra se o ente pode receber repasses).\nPágina do 
- edital: https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/edit
- ais/acao-00sx-apoio-a-projetos-de-desenvolvimento-sustentavel-local-105656
- 7/\nConfirme data e horário limite no edital oficial: https://www.gov.br/
- transferegov/pt-br
-URL:https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/a
- cao-00sx-apoio-a-projetos-de-desenvolvimento-sustentavel-local-1056567/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:Faltam 7 dias: Prazo final — Apoio a Projetos de Desenvolvime
- nto Sustentável Local Integrado
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Amanhã: Prazo final — Apoio a Projetos de Desenvolvimento Su
- stentável Local Integrado
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -819,15 +720,15 @@ SUMMARY:Prazo final: Recursos Hídricos: Água em Quantidade e Qualidade pa
  ra Sempre — Construção da Barragem Atalaia no Estado do Piauí
 DESCRIPTION:Ministério da Integração e do Desenvolvimento Regional · Pr
  ograma Transferegov 2220320260043 · 2321 · PT 18.544.2321.7G88.0022\nVal
- or: valor não informado pela fonte\nQuem pode participar: Governo do esta
- do\nCódigo do programa: 2220320260043. A proposta é cadastrada no Transf
- eregov.br (módulo Discricionárias)\, buscando por esse código. É preci
- so ter cadastro no Transferegov.br e\, para prefeituras e estados\, estar 
- em dia no CAUC (serviço do Tesouro Nacional que mostra se o ente pode rec
- eber repasses).\nPágina do edital: https://helloliueunice.github.io/Plata
- forma-Brasil-Brasileiro/editais/2321-recursos-hidricos-agua-em-quantidade-
- e-qualidade-para-sempre-pt-1056721/\nConfirme data e horário limite no ed
- ital oficial: https://www.gov.br/transferegov/pt-br
+ or: valor não informado pela fonte\nQuem pode participar: Município\nCó
+ digo do programa: 2220320260043. A proposta é cadastrada no Transferegov.
+ br (módulo Discricionárias)\, buscando por esse código. É preciso ter 
+ cadastro no Transferegov.br e\, para prefeituras e estados\, estar em dia 
+ no CAUC (serviço do Tesouro Nacional que mostra se o ente pode receber re
+ passes).\nPágina do edital: https://helloliueunice.github.io/Plataforma-B
+ rasil-Brasileiro/editais/2321-recursos-hidricos-agua-em-quantidade-e-quali
+ dade-para-sempre-pt-1056721/\nConfirme data e horário limite no edital of
+ icial: https://www.gov.br/transferegov/pt-br
 URL:https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/2
  321-recursos-hidricos-agua-em-quantidade-e-qualidade-para-sempre-pt-105672
  1/
@@ -857,14 +758,14 @@ SUMMARY:Prazo final: Desenvolvimento Regional e Ordenamento Territorial —
 DESCRIPTION:Ministério da Integração e do Desenvolvimento Regional · Pr
  ograma Transferegov 2220320260044 · 2317 · (TED 7AADAF SDR/MIDR) · PT 1
  5.244.2317.00SX.0001\nValor: valor não informado pela fonte\nQuem pode pa
- rticipar: Governo do estado\nCódigo do programa: 2220320260044. A propost
- a é cadastrada no Transferegov.br (módulo Discricionárias)\, buscando p
- or esse código. É preciso ter cadastro no Transferegov.br e\, para prefe
- ituras e estados\, estar em dia no CAUC (serviço do Tesouro Nacional que 
- mostra se o ente pode receber repasses).\nPágina do edital: https://hello
- liueunice.github.io/Plataforma-Brasil-Brasileiro/editais/2317-ted-7aadaf-s
- dr-midr-desenvolvimento-regional-e-ordenamento-1056725/\nConfirme data e h
- orário limite no edital oficial: https://www.gov.br/transferegov/pt-br
+ rticipar: Município\nCódigo do programa: 2220320260044. A proposta é ca
+ dastrada no Transferegov.br (módulo Discricionárias)\, buscando por esse
+  código. É preciso ter cadastro no Transferegov.br e\, para prefeituras 
+ e estados\, estar em dia no CAUC (serviço do Tesouro Nacional que mostra 
+ se o ente pode receber repasses).\nPágina do edital: https://helloliueuni
+ ce.github.io/Plataforma-Brasil-Brasileiro/editais/2317-ted-7aadaf-sdr-midr
+ -desenvolvimento-regional-e-ordenamento-1056725/\nConfirme data e horário
+  limite no edital oficial: https://www.gov.br/transferegov/pt-br
 URL:https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/2
  317-ted-7aadaf-sdr-midr-desenvolvimento-regional-e-ordenamento-1056725/
 TRANSP:TRANSPARENT
