@@ -1336,34 +1336,94 @@
       "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chq1t2hcRdfkMJUq8qYEt\"}"
     },
     "https://www.gov.br/palmares/pt-br/acesso-a-informacao/Como_inscrever_propostas_em_um_edital___Palmares.pdf/@@display-file/file": {
-      "em": "2026-12-08",
+      "em": "2026-12-09",
       "fonte": "palmares",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chs9V56HHTkm4zPppXvJn\"}"
     },
     "https://casa.org.br/chamadas/apoio-a-iniciativas-culturais-dos-povos-indigenas-na-amazonia-brasileira/": {
-      "em": "2026-12-08",
+      "em": "2026-12-09",
       "fonte": "fundo-casa",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chs9VGWrqn7DBfP1dE2ad\"}"
     },
     "https://casa.org.br/chamadas/apoio-a-comunidades-quilombolas-no-enfrentamento-dos-impactos-causados-pela-covid/": {
-      "em": "2026-12-08",
+      "em": "2026-12-09",
       "fonte": "fundo-casa",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chs9VJsFd3NEu4UB1wQ7D\"}"
     },
     "https://casa.org.br/chamadas/apoio-a-grupos-de-base-no-enfrentamento-de-emergencias-climaticas-provocadas-a-partir-dos-incendios-florestais/": {
-      "em": "2026-12-08",
+      "em": "2026-12-09",
       "fonte": "fundo-casa",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chs9VMMa2eG95PNKh59wz\"}"
     },
     "https://casa.org.br/chamadas/apoio-a-grupos-de-base-no-enfrentamento-da-covid-19-programa-fortalecendo-comunidades/": {
-      "em": "2026-12-08",
+      "em": "2026-12-09",
+      "fonte": "fundo-casa",
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chs9VPrQ6VNm3UszCJU8m\"}"
+    },
+    "https://www.bndes.gov.br/wps/portal/site/home/onde-atuamos/meio-ambiente/bndes-azul/bndes-corais/!ut/p/z0/fY5Nq8IwEEV_i4suQ1I_u60VWqRFy0PQbGRao462GTWpPPz15j0riIK7Ge7l3MMlX3Kp4Yo7sEgaKvev5HA9yuMoCft-OksWvhiOg3GWTKJeHA_4lMvXQpz6XZEvgnn-EyS9WdT_I3QvWZTtuDyB3TPUW-LLQm-UYdtGb4gZKpGgLlBp6ybfiJ-TjoiH81mGXJakrfq1LW-N2li0Tfnv7ok91coT5CIGtoGajCdqhcTaMRc-PODWVM-7pAug-ardVk5HWQyqaxqGnc4dypzwUA!!/": {
+      "em": "2026-12-09",
+      "fonte": "bndes-socioambiental",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://casa.org.br/chamadas/ii-chamada-de-projetos-programa-casa-cidades-amazonicas-2020-%e2%80%a8cidades-mais-justas-e-resilientes-cidades-e-mudanca-climatica/": {
+      "em": "2026-12-09",
       "fonte": "fundo-casa",
       "resultado": "erro",
-      "tentativas": 2
+      "tentativas": 1
+    },
+    "https://casa.org.br/chamadas/chamada-de-projetos-para-apoio-de-fortalecimento-ao-desenvolvimento-institucional-da-pesca-artesanal/": {
+      "em": "2026-12-09",
+      "fonte": "fundo-casa",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://casa.org.br/chamadas/apoio-ao-fortalecimento-das-organizacoes-que-trabalham-pelo-direito-ao-territorio/": {
+      "em": "2026-12-09",
+      "fonte": "fundo-casa",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://casa.org.br/chamadas/justica-ambiental-e-a-realidade-de-pessoas-com-deficiencia/": {
+      "em": "2026-12-09",
+      "fonte": "fundo-casa",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://casa.org.br/chamadas/apoio-aos-grupos-de-base-no-enfrentamento-a-covid-19-regioes-norte-e-nordeste/": {
+      "em": "2026-12-09",
+      "fonte": "fundo-casa",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://embrapii.org.br/chamadas-publicas/embrapii-e-fapesp-selecionam-pesquisa-para-financiamento/": {
+      "em": "2026-12-09",
+      "fonte": "embrapii",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://embrapii.org.br/chamadas-publicas/chamada-publica-unidades-embrapii-no-03-2025/": {
+      "em": "2026-12-09",
+      "fonte": "embrapii",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://embrapii.org.br/chamadas-publicas/chamada-publica-centro-de-competencia-no-03-2025/": {
+      "em": "2026-12-09",
+      "fonte": "embrapii",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://embrapii.org.br/chamadas-publicas/chamada-publica-centro-de-competencia-embrapii-no-02-2025/": {
+      "em": "2026-12-09",
+      "fonte": "embrapii",
+      "resultado": "erro",
+      "tentativas": 1
     }
   },
   "paginas": {
@@ -1497,6 +1557,16 @@
     }
   },
   "execucoes": [
+    {
+      "em": "2026-12-09",
+      "fontes": 14,
+      "linksNovos": 23,
+      "candidatos": 0,
+      "descartados": 0,
+      "erros": 19,
+      "pulados": 0,
+      "chamadasApi": 15
+    },
     {
       "em": "2026-12-08",
       "fontes": 14,
@@ -1781,16 +1851,6 @@
       "em": "2026-11-09",
       "fontes": 14,
       "linksNovos": 244,
-      "candidatos": 0,
-      "descartados": 0,
-      "erros": 18,
-      "pulados": 0,
-      "chamadasApi": 15
-    },
-    {
-      "em": "2026-11-08",
-      "fontes": 14,
-      "linksNovos": 255,
       "candidatos": 0,
       "descartados": 0,
       "erros": 18,
