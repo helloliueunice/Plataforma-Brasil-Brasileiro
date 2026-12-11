@@ -1372,55 +1372,91 @@
       "tentativas": 1
     },
     "https://casa.org.br/chamadas/ii-chamada-de-projetos-programa-casa-cidades-amazonicas-2020-%e2%80%a8cidades-mais-justas-e-resilientes-cidades-e-mudanca-climatica/": {
-      "em": "2026-12-09",
+      "em": "2026-12-11",
       "fonte": "fundo-casa",
       "resultado": "erro",
-      "tentativas": 1
+      "tentativas": 2
     },
     "https://casa.org.br/chamadas/chamada-de-projetos-para-apoio-de-fortalecimento-ao-desenvolvimento-institucional-da-pesca-artesanal/": {
-      "em": "2026-12-09",
+      "em": "2026-12-11",
       "fonte": "fundo-casa",
       "resultado": "erro",
-      "tentativas": 1
+      "tentativas": 2
     },
     "https://casa.org.br/chamadas/apoio-ao-fortalecimento-das-organizacoes-que-trabalham-pelo-direito-ao-territorio/": {
-      "em": "2026-12-09",
+      "em": "2026-12-11",
       "fonte": "fundo-casa",
       "resultado": "erro",
-      "tentativas": 1
+      "tentativas": 2
     },
     "https://casa.org.br/chamadas/justica-ambiental-e-a-realidade-de-pessoas-com-deficiencia/": {
-      "em": "2026-12-09",
+      "em": "2026-12-11",
       "fonte": "fundo-casa",
       "resultado": "erro",
-      "tentativas": 1
+      "tentativas": 2
     },
     "https://casa.org.br/chamadas/apoio-aos-grupos-de-base-no-enfrentamento-a-covid-19-regioes-norte-e-nordeste/": {
-      "em": "2026-12-09",
+      "em": "2026-12-11",
       "fonte": "fundo-casa",
       "resultado": "erro",
-      "tentativas": 1
+      "tentativas": 2
     },
     "https://embrapii.org.br/chamadas-publicas/embrapii-e-fapesp-selecionam-pesquisa-para-financiamento/": {
-      "em": "2026-12-09",
+      "em": "2026-12-11",
       "fonte": "embrapii",
       "resultado": "erro",
-      "tentativas": 1
+      "tentativas": 2
     },
     "https://embrapii.org.br/chamadas-publicas/chamada-publica-unidades-embrapii-no-03-2025/": {
-      "em": "2026-12-09",
+      "em": "2026-12-11",
       "fonte": "embrapii",
       "resultado": "erro",
-      "tentativas": 1
+      "tentativas": 2
     },
     "https://embrapii.org.br/chamadas-publicas/chamada-publica-centro-de-competencia-no-03-2025/": {
-      "em": "2026-12-09",
+      "em": "2026-12-11",
+      "fonte": "embrapii",
+      "resultado": "erro",
+      "tentativas": 2
+    },
+    "https://embrapii.org.br/chamadas-publicas/chamada-publica-centro-de-competencia-embrapii-no-02-2025/": {
+      "em": "2026-12-11",
+      "fonte": "embrapii",
+      "resultado": "erro",
+      "tentativas": 2
+    },
+    "https://embrapii.org.br/chamadas-publicas/chamada-unidades-02-2025/": {
+      "em": "2026-12-11",
       "fonte": "embrapii",
       "resultado": "erro",
       "tentativas": 1
     },
-    "https://embrapii.org.br/chamadas-publicas/chamada-publica-centro-de-competencia-embrapii-no-02-2025/": {
-      "em": "2026-12-09",
+    "https://embrapii.org.br/chamadas-publicas/chamada-publica-centro-de-competencia-embrapii-no-01-2025/": {
+      "em": "2026-12-11",
+      "fonte": "embrapii",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://embrapii.org.br/chamadas-publicas/chamada-publica-unidades-embrapii-no-01-2025/": {
+      "em": "2026-12-11",
+      "fonte": "embrapii",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://embrapii.org.br/chamadas-publicas/chamada-publica-de-unidades-embrapii-no-01-2026/": {
+      "em": "2026-12-11",
+      "fonte": "embrapii",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://embrapii.org.br/chamadas-publicas/chamada-interna-no-03-para-projetos-de-alto-impacto-em-descarbonizacao-do-setor-de-aco-e-cimento-giz/": {
+      "em": "2026-12-11",
+      "fonte": "embrapii",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://embrapii.org.br/chamadas-publicas/chamada-publica-n02-2026-para-projetos-de-alto-impacto-em-economia-circular/": {
+      "em": "2026-12-11",
       "fonte": "embrapii",
       "resultado": "erro",
       "tentativas": 1
@@ -1472,8 +1508,8 @@
       "em": "2026-10-31"
     },
     "https://www.finep.gov.br/e/chamada-publica/222684/1060720": {
-      "hash": "f70c613f81c7691e",
-      "em": "2026-10-31"
+      "hash": "d6c4dddf2f3d7272",
+      "em": "2026-12-11"
     },
     "https://www.finep.gov.br/e/chamada-publica/222684/1060260": {
       "hash": "fa596163631a5597",
@@ -1524,8 +1560,8 @@
       "em": "2026-10-31"
     },
     "https://www.finep.gov.br/e/chamada-publica/222684/1057230": {
-      "hash": "9b9b21cf11cc8055",
-      "em": "2026-10-31"
+      "hash": "6dbf2152924a6999",
+      "em": "2026-12-11"
     },
     "https://fapesp.br/18417/chamada-de-propostas-bolsa-estagio-de-pesquisa-no-exterior-bepe-mestrado-2026": {
       "hash": "0cba8612e2b9c2dc",
@@ -1557,6 +1593,16 @@
     }
   },
   "execucoes": [
+    {
+      "em": "2026-12-11",
+      "fontes": 14,
+      "linksNovos": 17,
+      "candidatos": 0,
+      "descartados": 0,
+      "erros": 19,
+      "pulados": 0,
+      "chamadasApi": 15
+    },
     {
       "em": "2026-12-09",
       "fontes": 14,
@@ -1839,16 +1885,6 @@
     },
     {
       "em": "2026-11-10",
-      "fontes": 14,
-      "linksNovos": 244,
-      "candidatos": 0,
-      "descartados": 0,
-      "erros": 18,
-      "pulados": 0,
-      "chamadasApi": 15
-    },
-    {
-      "em": "2026-11-09",
       "fontes": 14,
       "linksNovos": 244,
       "candidatos": 0,
