@@ -1372,82 +1372,82 @@
       "tentativas": 1
     },
     "https://casa.org.br/chamadas/ii-chamada-de-projetos-programa-casa-cidades-amazonicas-2020-%e2%80%a8cidades-mais-justas-e-resilientes-cidades-e-mudanca-climatica/": {
-      "em": "2026-12-11",
+      "em": "2026-12-12",
       "fonte": "fundo-casa",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chw96hfauLbr2yULQWmXA\"}"
     },
     "https://casa.org.br/chamadas/chamada-de-projetos-para-apoio-de-fortalecimento-ao-desenvolvimento-institucional-da-pesca-artesanal/": {
-      "em": "2026-12-11",
+      "em": "2026-12-12",
       "fonte": "fundo-casa",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chw96k4C1vUJEJz9t3MAJ\"}"
     },
     "https://casa.org.br/chamadas/apoio-ao-fortalecimento-das-organizacoes-que-trabalham-pelo-direito-ao-territorio/": {
-      "em": "2026-12-11",
+      "em": "2026-12-12",
       "fonte": "fundo-casa",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chw96nb1HFRfQSjoooQt6\"}"
     },
     "https://casa.org.br/chamadas/justica-ambiental-e-a-realidade-de-pessoas-com-deficiencia/": {
-      "em": "2026-12-11",
+      "em": "2026-12-12",
       "fonte": "fundo-casa",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chw96ppgmHqWV71QqLyJV\"}"
     },
     "https://casa.org.br/chamadas/apoio-aos-grupos-de-base-no-enfrentamento-a-covid-19-regioes-norte-e-nordeste/": {
-      "em": "2026-12-11",
+      "em": "2026-12-12",
       "fonte": "fundo-casa",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chw96sCpSqfutANXwWKRT\"}"
     },
     "https://embrapii.org.br/chamadas-publicas/embrapii-e-fapesp-selecionam-pesquisa-para-financiamento/": {
-      "em": "2026-12-11",
+      "em": "2026-12-12",
       "fonte": "embrapii",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chw977fxXgD2vU635AYiJ\"}"
     },
     "https://embrapii.org.br/chamadas-publicas/chamada-publica-unidades-embrapii-no-03-2025/": {
-      "em": "2026-12-11",
+      "em": "2026-12-12",
       "fonte": "embrapii",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chw978ZXxfXB4BfJs1hwm\"}"
     },
     "https://embrapii.org.br/chamadas-publicas/chamada-publica-centro-de-competencia-no-03-2025/": {
-      "em": "2026-12-11",
+      "em": "2026-12-12",
       "fonte": "embrapii",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chw979TcNjTzo2AjrctRT\"}"
     },
     "https://embrapii.org.br/chamadas-publicas/chamada-publica-centro-de-competencia-embrapii-no-02-2025/": {
-      "em": "2026-12-11",
+      "em": "2026-12-12",
+      "fonte": "embrapii",
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chw97APArdGoEANXx8Z1s\"}"
+    },
+    "https://embrapii.org.br/chamadas-publicas/chamada-unidades-02-2025/": {
+      "em": "2026-12-12",
       "fonte": "embrapii",
       "resultado": "erro",
       "tentativas": 2
     },
-    "https://embrapii.org.br/chamadas-publicas/chamada-unidades-02-2025/": {
-      "em": "2026-12-11",
-      "fonte": "embrapii",
-      "resultado": "erro",
-      "tentativas": 1
-    },
     "https://embrapii.org.br/chamadas-publicas/chamada-publica-centro-de-competencia-embrapii-no-01-2025/": {
-      "em": "2026-12-11",
+      "em": "2026-12-12",
       "fonte": "embrapii",
       "resultado": "erro",
-      "tentativas": 1
+      "tentativas": 2
     },
     "https://embrapii.org.br/chamadas-publicas/chamada-publica-unidades-embrapii-no-01-2025/": {
-      "em": "2026-12-11",
+      "em": "2026-12-12",
       "fonte": "embrapii",
       "resultado": "erro",
-      "tentativas": 1
+      "tentativas": 2
     },
     "https://embrapii.org.br/chamadas-publicas/chamada-publica-de-unidades-embrapii-no-01-2026/": {
-      "em": "2026-12-11",
+      "em": "2026-12-12",
       "fonte": "embrapii",
       "resultado": "erro",
-      "tentativas": 1
+      "tentativas": 2
     },
     "https://embrapii.org.br/chamadas-publicas/chamada-interna-no-03-para-projetos-de-alto-impacto-em-descarbonizacao-do-setor-de-aco-e-cimento-giz/": {
       "em": "2026-12-11",
@@ -1457,6 +1457,18 @@
     },
     "https://embrapii.org.br/chamadas-publicas/chamada-publica-n02-2026-para-projetos-de-alto-impacto-em-economia-circular/": {
       "em": "2026-12-11",
+      "fonte": "embrapii",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://embrapii.org.br/chamadas-publicas/chamada-publica-centro-de-competencia-embrapii-no-02-2026/": {
+      "em": "2026-12-12",
+      "fonte": "embrapii",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://embrapii.org.br/chamadas-publicas/chamada-publica-centro-de-competencia-embrapii-no-01-2026/": {
+      "em": "2026-12-12",
       "fonte": "embrapii",
       "resultado": "erro",
       "tentativas": 1
@@ -1508,8 +1520,8 @@
       "em": "2026-10-31"
     },
     "https://www.finep.gov.br/e/chamada-publica/222684/1060720": {
-      "hash": "d6c4dddf2f3d7272",
-      "em": "2026-12-11"
+      "hash": "5db780c0a2e2119e",
+      "em": "2026-12-12"
     },
     "https://www.finep.gov.br/e/chamada-publica/222684/1060260": {
       "hash": "fa596163631a5597",
@@ -1560,8 +1572,8 @@
       "em": "2026-10-31"
     },
     "https://www.finep.gov.br/e/chamada-publica/222684/1057230": {
-      "hash": "6dbf2152924a6999",
-      "em": "2026-12-11"
+      "hash": "ab4efa6d8bfd6b32",
+      "em": "2026-12-12"
     },
     "https://fapesp.br/18417/chamada-de-propostas-bolsa-estagio-de-pesquisa-no-exterior-bepe-mestrado-2026": {
       "hash": "0cba8612e2b9c2dc",
@@ -1593,6 +1605,16 @@
     }
   },
   "execucoes": [
+    {
+      "em": "2026-12-12",
+      "fontes": 14,
+      "linksNovos": 19,
+      "candidatos": 0,
+      "descartados": 0,
+      "erros": 20,
+      "pulados": 0,
+      "chamadasApi": 15
+    },
     {
       "em": "2026-12-11",
       "fontes": 14,
@@ -1877,16 +1899,6 @@
       "em": "2026-11-11",
       "fontes": 14,
       "linksNovos": 246,
-      "candidatos": 0,
-      "descartados": 0,
-      "erros": 18,
-      "pulados": 0,
-      "chamadasApi": 15
-    },
-    {
-      "em": "2026-11-10",
-      "fontes": 14,
-      "linksNovos": 244,
       "candidatos": 0,
       "descartados": 0,
       "erros": 18,
