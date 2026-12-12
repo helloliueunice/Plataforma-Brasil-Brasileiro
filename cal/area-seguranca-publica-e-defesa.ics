@@ -16,6 +16,38 @@ X-WR-TIMEZONE:America/Sao_Paulo
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:edital-1057006-encerramento@fundosbrasil
+DTSTAMP:20261031T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Prazo final: Criação de Vagas Prisionais em Celas Físicas
+DESCRIPTION:Ministério da Justiça e Segurança Pública · Programa Trans
+ feregov 3000020260032\nValor: valor não informado pela fonte\nQuem pode p
+ articipar: Governo do estado\nCódigo do programa: 3000020260032. A propos
+ ta é cadastrada no Transferegov.br (módulo Discricionárias)\, buscando 
+ por esse código. É preciso ter cadastro no Transferegov.br e\, para pref
+ eituras e estados\, estar em dia no CAUC (serviço do Tesouro Nacional que
+  mostra se o ente pode receber repasses).\nPágina do edital: https://hell
+ oliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/criacao-de-vagas
+ -prisionais-em-celas-fisicas-1057006/\nConfirme data e horário limite no 
+ edital oficial: https://www.gov.br/transferegov/pt-br
+URL:https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/c
+ riacao-de-vagas-prisionais-em-celas-fisicas-1057006/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Faltam 7 dias: Prazo final — Criação de Vagas Prisionais em
+  Celas Físicas
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Amanhã: Prazo final — Criação de Vagas Prisionais em Celas
+  Físicas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:edital-1055950-encerramento@fundosbrasil
 DTSTAMP:20261031T120000Z
 DTSTART;VALUE=DATE:20261213
