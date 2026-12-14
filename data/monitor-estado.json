@@ -1450,40 +1450,40 @@
       "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChxvPZwhjoUdwcVeYonen\"}"
     },
     "https://embrapii.org.br/chamadas-publicas/chamada-interna-no-03-para-projetos-de-alto-impacto-em-descarbonizacao-do-setor-de-aco-e-cimento-giz/": {
-      "em": "2026-12-12",
+      "em": "2026-12-13",
       "fonte": "embrapii",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chzoj7wGT7xJJfjzDSckf\"}"
     },
     "https://embrapii.org.br/chamadas-publicas/chamada-publica-n02-2026-para-projetos-de-alto-impacto-em-economia-circular/": {
-      "em": "2026-12-12",
+      "em": "2026-12-13",
       "fonte": "embrapii",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chzoj8iQq9gNnu8ZU2TQ5\"}"
     },
     "https://embrapii.org.br/chamadas-publicas/chamada-publica-centro-de-competencia-embrapii-no-02-2026/": {
-      "em": "2026-12-12",
+      "em": "2026-12-13",
       "fonte": "embrapii",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chzoj6Sz2bJGaX7ac5Cd1\"}"
     },
     "https://embrapii.org.br/chamadas-publicas/chamada-publica-centro-de-competencia-embrapii-no-01-2026/": {
-      "em": "2026-12-12",
+      "em": "2026-12-13",
+      "fonte": "embrapii",
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chzoj7CdD9RBFmPibmfLZ\"}"
+    },
+    "https://embrapii.org.br/chamadas-publicas/chamada-interna-no-01-2026-para-a-selecao-de-unidades-e-centros-de-competencia-embrapii-para-atuacao-no-programa-jornada-do-conhecimento-para-pesquisadores-de-incts/": {
+      "em": "2026-12-13",
       "fonte": "embrapii",
       "resultado": "erro",
       "tentativas": 2
     },
-    "https://embrapii.org.br/chamadas-publicas/chamada-interna-no-01-2026-para-a-selecao-de-unidades-e-centros-de-competencia-embrapii-para-atuacao-no-programa-jornada-do-conhecimento-para-pesquisadores-de-incts/": {
-      "em": "2026-12-12",
-      "fonte": "embrapii",
-      "resultado": "erro",
-      "tentativas": 1
-    },
     "https://embrapii.org.br/chamadas-publicas/chamada-publica-para-capacitacao-em-maturidade-para-grupos-de-pesquisa-em-icts-da-regiao-norte-n01-2026/": {
-      "em": "2026-12-12",
+      "em": "2026-12-13",
       "fonte": "embrapii",
       "resultado": "erro",
-      "tentativas": 1
+      "tentativas": 2
     }
   },
   "paginas": {
@@ -1617,6 +1617,16 @@
     }
   },
   "execucoes": [
+    {
+      "em": "2026-12-13",
+      "fontes": 14,
+      "linksNovos": 6,
+      "candidatos": 0,
+      "descartados": 0,
+      "erros": 11,
+      "pulados": 0,
+      "chamadasApi": 6
+    },
     {
       "em": "2026-12-12",
       "fontes": 14,
@@ -1901,16 +1911,6 @@
       "em": "2026-11-13",
       "fontes": 14,
       "linksNovos": 236,
-      "candidatos": 0,
-      "descartados": 0,
-      "erros": 18,
-      "pulados": 0,
-      "chamadasApi": 15
-    },
-    {
-      "em": "2026-11-12",
-      "fontes": 14,
-      "linksNovos": 233,
       "candidatos": 0,
       "descartados": 0,
       "erros": 18,
