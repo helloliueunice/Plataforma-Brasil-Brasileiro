@@ -2,20 +2,12 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>Radar Fomento — editais de Segurança Pública e Defesa</title>
-  <link>https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/area/seguranca-publica-e-defesa/</link>
+  <link>https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/</link>
   <atom:link href="https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/feeds/area-seguranca-publica-e-defesa.xml" rel="self" type="application/rss+xml"/>
   <description>Editais com inscrições abertas ou previstas (editais de Segurança Pública e Defesa), com link para a fonte oficial. Confirme sempre no edital oficial.</description>
   <language>pt-BR</language>
   <ttl>720</ttl>
   <lastBuildDate>Sat, 31 Oct 2026 15:00:00 GMT</lastBuildDate>
-  <item>
-    <title>Senasp - Dicricionária - 21BQ - Piauí - Construção do Núcleo Regional de Polícia Científica (Floriano - PI) — Ministério da Justiça e Segurança Pública</title>
-    <link>https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/senasp-dicricionaria-21bq-piaui-construcao-do-nucleo-regional-de-1055950/</link>
-    <guid isPermaLink="true">https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/senasp-dicricionaria-21bq-piaui-construcao-do-nucleo-regional-de-1055950/</guid>
-    <pubDate>Thu, 03 Dec 2026 15:00:00 GMT</pubDate>
-    <category>Segurança Pública e Defesa</category>
-    <category>Governo do estado</category>
-    <description>Programa Transferegov 3000020260005. valor não informado pela fonte · Governo do estado · inscrições de 03/12/2026 a 13/12/2026. Celebração de contrato de repasse com o Estado do Piauí, destinado à construção da sede do Núcleo Regional de Polícia Científica no município de Floriano/PI, visando à modernização da infraestrutura pericial, ao fortalecimento da investigação criminal e à ampliação do acesso regional aos serviços de perícia oficial.PROCESSO ADMINISTRATIVOSEI/MJSP nº 08084.009830/2026-79.ORIENTAÇÕES PARA APRESENTAÇÃO DA PROPOSTAO proponente deverá observar as disposições da Portaria Conjunta MGI/MF/CGU nº 33, de 30 de agosto de 2023, e suas alterações, bem como as orientações e os modelos disponibilizados no se</description>
-  </item>
+
 </channel>
 </rss>
