@@ -1474,16 +1474,22 @@
       "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chzoj7CdD9RBFmPibmfLZ\"}"
     },
     "https://embrapii.org.br/chamadas-publicas/chamada-interna-no-01-2026-para-a-selecao-de-unidades-e-centros-de-competencia-embrapii-para-atuacao-no-programa-jornada-do-conhecimento-para-pesquisadores-de-incts/": {
-      "em": "2026-12-13",
+      "em": "2026-12-15",
       "fonte": "embrapii",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci39qH4DQ1R6EsbbeZydA\"}"
     },
     "https://embrapii.org.br/chamadas-publicas/chamada-publica-para-capacitacao-em-maturidade-para-grupos-de-pesquisa-em-icts-da-regiao-norte-n01-2026/": {
-      "em": "2026-12-13",
+      "em": "2026-12-15",
       "fonte": "embrapii",
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci39qJBRno6YAbK3q1ik3\"}"
+    },
+    "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-22-2026/chamada-publica-cnpq-N-22-2026": {
+      "em": "2026-12-15",
+      "fonte": "cnpq",
       "resultado": "erro",
-      "tentativas": 2
+      "tentativas": 1
     }
   },
   "paginas": {
@@ -1532,8 +1538,8 @@
       "em": "2026-10-31"
     },
     "https://www.finep.gov.br/e/chamada-publica/222684/1060720": {
-      "hash": "5db780c0a2e2119e",
-      "em": "2026-12-12"
+      "hash": "d8dc1c2376a8e74b",
+      "em": "2026-12-15"
     },
     "https://www.finep.gov.br/e/chamada-publica/222684/1060260": {
       "hash": "fa596163631a5597",
@@ -1584,8 +1590,8 @@
       "em": "2026-10-31"
     },
     "https://www.finep.gov.br/e/chamada-publica/222684/1057230": {
-      "hash": "ab4efa6d8bfd6b32",
-      "em": "2026-12-12"
+      "hash": "9880ba8cac824aef",
+      "em": "2026-12-15"
     },
     "https://fapesp.br/18417/chamada-de-propostas-bolsa-estagio-de-pesquisa-no-exterior-bepe-mestrado-2026": {
       "hash": "0cba8612e2b9c2dc",
@@ -1617,6 +1623,16 @@
     }
   },
   "execucoes": [
+    {
+      "em": "2026-12-15",
+      "fontes": 14,
+      "linksNovos": 3,
+      "candidatos": 0,
+      "descartados": 0,
+      "erros": 7,
+      "pulados": 0,
+      "chamadasApi": 3
+    },
     {
       "em": "2026-12-13",
       "fontes": 14,
@@ -1901,16 +1917,6 @@
       "em": "2026-11-14",
       "fontes": 14,
       "linksNovos": 235,
-      "candidatos": 0,
-      "descartados": 0,
-      "erros": 18,
-      "pulados": 0,
-      "chamadasApi": 15
-    },
-    {
-      "em": "2026-11-13",
-      "fontes": 14,
-      "linksNovos": 236,
       "candidatos": 0,
       "descartados": 0,
       "erros": 18,
