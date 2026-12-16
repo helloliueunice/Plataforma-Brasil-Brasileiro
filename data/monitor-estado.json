@@ -1366,10 +1366,10 @@
       "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chs9VPrQ6VNm3UszCJU8m\"}"
     },
     "https://www.bndes.gov.br/wps/portal/site/home/onde-atuamos/meio-ambiente/bndes-azul/bndes-corais/!ut/p/z0/fY5Nq8IwEEV_i4suQ1I_u60VWqRFy0PQbGRao462GTWpPPz15j0riIK7Ge7l3MMlX3Kp4Yo7sEgaKvev5HA9yuMoCft-OksWvhiOg3GWTKJeHA_4lMvXQpz6XZEvgnn-EyS9WdT_I3QvWZTtuDyB3TPUW-LLQm-UYdtGb4gZKpGgLlBp6ybfiJ-TjoiH81mGXJakrfq1LW-N2li0Tfnv7ok91coT5CIGtoGajCdqhcTaMRc-PODWVM-7pAug-ardVk5HWQyqaxqGnc4dypzwUA!!/": {
-      "em": "2026-12-09",
+      "em": "2026-12-16",
       "fonte": "bndes-socioambiental",
       "resultado": "erro",
-      "tentativas": 1
+      "tentativas": 2
     },
     "https://casa.org.br/chamadas/ii-chamada-de-projetos-programa-casa-cidades-amazonicas-2020-%e2%80%a8cidades-mais-justas-e-resilientes-cidades-e-mudanca-climatica/": {
       "em": "2026-12-12",
@@ -1488,14 +1488,14 @@
     "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-22-2026/chamada-publica-cnpq-N-22-2026": {
       "em": "2026-12-16",
       "fonte": "cnpq",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci5zzMjTdQxhT3YbvHzRp\"}"
     },
     "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/chamada-publica-cnpq-N-35-2026": {
       "em": "2026-12-16",
       "fonte": "cnpq",
       "resultado": "erro",
-      "tentativas": 1
+      "tentativas": 2
     }
   },
   "paginas": {
@@ -1629,6 +1629,16 @@
     }
   },
   "execucoes": [
+    {
+      "em": "2026-12-16",
+      "fontes": 14,
+      "linksNovos": 3,
+      "candidatos": 0,
+      "descartados": 0,
+      "erros": 7,
+      "pulados": 0,
+      "chamadasApi": 3
+    },
     {
       "em": "2026-12-16",
       "fontes": 14,
@@ -1918,16 +1928,6 @@
       "erros": 18,
       "pulados": 0,
       "chamadasApi": 15
-    },
-    {
-      "em": "2026-11-15",
-      "fontes": 14,
-      "linksNovos": 221,
-      "candidatos": 0,
-      "descartados": 0,
-      "erros": 19,
-      "pulados": 0,
-      "chamadasApi": 14
     }
   ]
 }
