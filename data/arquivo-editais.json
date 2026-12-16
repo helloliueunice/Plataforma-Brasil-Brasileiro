@@ -2543,11 +2543,11 @@
       ],
       "modalidade": "Termo de compromisso",
       "publico": [
-        "municipio"
+        "estado"
       ],
       "abrangencia": "Não informada",
-      "ufCadastro": "RR",
-      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica RR. Confira no programa antes de propor.",
+      "ufCadastro": "AP",
+      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica AP. Confira no programa antes de propor.",
       "moeda": "BRL",
       "valorMax": null,
       "valorNota": "Valores, contrapartida e limites por proposta estão nas regras do programa no Transferegov.br.",
@@ -2594,8 +2594,8 @@
         "osc"
       ],
       "abrangencia": "Não informada",
-      "ufCadastro": "BA",
-      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica BA. Confira no programa antes de propor.",
+      "ufCadastro": "AM",
+      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica AM. Confira no programa antes de propor.",
       "moeda": "BRL",
       "valorMax": null,
       "valorNota": "Valores, contrapartida e limites por proposta estão nas regras do programa no Transferegov.br.",
@@ -2687,8 +2687,8 @@
         "osc"
       ],
       "abrangencia": "Não informada",
-      "ufCadastro": "PB",
-      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica PB. Confira no programa antes de propor.",
+      "ufCadastro": "PA",
+      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica PA. Confira no programa antes de propor.",
       "moeda": "BRL",
       "valorMax": null,
       "valorNota": "Valores, contrapartida e limites por proposta estão nas regras do programa no Transferegov.br.",
@@ -2732,11 +2732,11 @@
       ],
       "modalidade": "Convênio",
       "publico": [
-        "estado"
+        "municipio"
       ],
       "abrangencia": "Não informada",
-      "ufCadastro": "GO",
-      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica GO. Confira no programa antes de propor.",
+      "ufCadastro": "AL",
+      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica AL. Confira no programa antes de propor.",
       "moeda": "BRL",
       "valorMax": null,
       "valorNota": "Valores, contrapartida e limites por proposta estão nas regras do programa no Transferegov.br.",
@@ -2783,8 +2783,8 @@
         "municipio"
       ],
       "abrangencia": "Não informada",
-      "ufCadastro": "DF",
-      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica DF. Confira no programa antes de propor.",
+      "ufCadastro": "CE",
+      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica CE. Confira no programa antes de propor.",
       "moeda": "BRL",
       "valorMax": null,
       "valorNota": "Valores, contrapartida e limites por proposta estão nas regras do programa no Transferegov.br.",
@@ -2797,7 +2797,7 @@
       "link": "https://www.gov.br/transferegov/pt-br",
       "linkNota": "No Transferegov.br, procure o programa pelo código 5300020260002.",
       "fonte": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=55992",
-      "verificadoEm": "2026-12-12",
+      "verificadoEm": "2026-12-16",
       "criterios": [
         {
           "nome": "Existência de dotação orçamentária; disponibilização de limite orçamentário pelos órgãos setoriais responsáveis; atendimento às diretrizes e procedimentos estabelecidos em Portaria e aos princípios da"
@@ -2828,11 +2828,11 @@
       ],
       "modalidade": "Convênio",
       "publico": [
-        "municipio"
+        "estado"
       ],
       "abrangencia": "Não informada",
-      "ufCadastro": "MS",
-      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica MS. Confira no programa antes de propor.",
+      "ufCadastro": "RR",
+      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica RR. Confira no programa antes de propor.",
       "moeda": "BRL",
       "valorMax": null,
       "valorNota": "Valores, contrapartida e limites por proposta estão nas regras do programa no Transferegov.br.",
@@ -2879,8 +2879,8 @@
         "municipio"
       ],
       "abrangencia": "Não informada",
-      "ufCadastro": "SP",
-      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica SP. Confira no programa antes de propor.",
+      "ufCadastro": "BA",
+      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica BA. Confira no programa antes de propor.",
       "moeda": "BRL",
       "valorMax": null,
       "valorNota": "Valores, contrapartida e limites por proposta estão nas regras do programa no Transferegov.br.",
@@ -2893,7 +2893,7 @@
       "link": "https://www.gov.br/transferegov/pt-br",
       "linkNota": "No Transferegov.br, procure o programa pelo código 2200020260004.",
       "fonte": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56045",
-      "verificadoEm": "2026-12-11",
+      "verificadoEm": "2026-12-16",
       "criterios": [
         {
           "nome": "A seleção da proposta de trabalho será feita mediante a verificação da concordância do objeto pretendido com o enquadramento do programa, juntamente com a existência de dotação e disponibilidade orçam"
@@ -2907,8 +2907,7 @@
       "fluxoContinuo": false,
       "origem": "transferegov",
       "codigoPrograma": "2200020260004",
-      "objeto": "O programa tem como objetivo principal o apoio e incentivo ao desenvolvimento do setor agropecuário, por meio de ações de custeio e investimentos em infraestrutura, capacitação, insumos, máquinas e equipamentos. As ações contempladas incluem: Custeio de atividades agropecuárias, por meio do financiamento de: Realização de eventos técnicos e promocionais; Programas de capacitação para produtores; Aquisição de insumos agropecuários. Aquisição de máquinas e equipamentos agrícolas e agroindustriais, com foco no fortalecimento da produção, transformação, comercialização e distribuição de produtos, ",
-      "arquivoSaiuEm": "2026-12-12"
+      "objeto": "O programa tem como objetivo principal o apoio e incentivo ao desenvolvimento do setor agropecuário, por meio de ações de custeio e investimentos em infraestrutura, capacitação, insumos, máquinas e equipamentos. As ações contempladas incluem: Custeio de atividades agropecuárias, por meio do financiamento de: Realização de eventos técnicos e promocionais; Programas de capacitação para produtores; Aquisição de insumos agropecuários. Aquisição de máquinas e equipamentos agrícolas e agroindustriais, com foco no fortalecimento da produção, transformação, comercialização e distribuição de produtos, "
     },
     "1056046": {
       "id": 1056046,
@@ -2928,8 +2927,8 @@
         "osc"
       ],
       "abrangencia": "Não informada",
-      "ufCadastro": "TO",
-      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica TO. Confira no programa antes de propor.",
+      "ufCadastro": "AM",
+      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica AM. Confira no programa antes de propor.",
       "moeda": "BRL",
       "valorMax": null,
       "valorNota": "Valores, contrapartida e limites por proposta estão nas regras do programa no Transferegov.br.",
@@ -2976,8 +2975,8 @@
         "estado"
       ],
       "abrangencia": "Não informada",
-      "ufCadastro": "MT",
-      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica MT. Confira no programa antes de propor.",
+      "ufCadastro": "MS",
+      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica MS. Confira no programa antes de propor.",
       "moeda": "BRL",
       "valorMax": null,
       "valorNota": "Valores, contrapartida e limites por proposta estão nas regras do programa no Transferegov.br.",
@@ -3052,7 +3051,8 @@
       "fluxoContinuo": false,
       "origem": "transferegov",
       "codigoPrograma": "2200020260018",
-      "objeto": "O programa tem como objetivo principal o apoio e incentivo ao desenvolvimento do setor agropecuário, por meio de investimentos em infraestrutura. As ações contempladas incluem: Execução de obras e serviços de engenharia civil, incluindo: Construções e ampliações de edificações de interesse coletivo voltadas à agropecuária; Reformas de estruturas existentes; Obras de irrigação e outras intervenções de infraestrutura rural. Obras de Fomento à agroindústria, por meio do incentivo à transformação e beneficiamento de produtos agropecuários (de origem vegetal ou animal), com foco na geração de valor"
+      "objeto": "O programa tem como objetivo principal o apoio e incentivo ao desenvolvimento do setor agropecuário, por meio de investimentos em infraestrutura. As ações contempladas incluem: Execução de obras e serviços de engenharia civil, incluindo: Construções e ampliações de edificações de interesse coletivo voltadas à agropecuária; Reformas de estruturas existentes; Obras de irrigação e outras intervenções de infraestrutura rural. Obras de Fomento à agroindústria, por meio do incentivo à transformação e beneficiamento de produtos agropecuários (de origem vegetal ou animal), com foco na geração de valor",
+      "arquivoSaiuEm": "2026-12-16"
     },
     "1056156": {
       "id": 1056156,
@@ -3121,8 +3121,8 @@
         "osc"
       ],
       "abrangencia": "Não informada",
-      "ufCadastro": "AP",
-      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica AP. Confira no programa antes de propor.",
+      "ufCadastro": "BA",
+      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica BA. Confira no programa antes de propor.",
       "moeda": "BRL",
       "valorMax": null,
       "valorNota": "Valores, contrapartida e limites por proposta estão nas regras do programa no Transferegov.br.",
@@ -3166,11 +3166,11 @@
       ],
       "modalidade": "Convênio",
       "publico": [
-        "municipio"
+        "osc"
       ],
       "abrangencia": "Não informada",
-      "ufCadastro": "MG",
-      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica MG. Confira no programa antes de propor.",
+      "ufCadastro": "AC",
+      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica AC. Confira no programa antes de propor.",
       "moeda": "BRL",
       "valorMax": null,
       "valorNota": "Valores, contrapartida e limites por proposta estão nas regras do programa no Transferegov.br.",
@@ -3178,7 +3178,7 @@
       "publicadoEm": "2026-03-12",
       "abertura": "2026-03-10",
       "encerramento": "2026-12-31",
-      "prazoNota": "Código do programa: 2629120260004. A proposta é cadastrada no Transferegov.br (módulo Discricionárias), buscando por esse código. É preciso ter cadastro no Transferegov.br e, para prefeituras e estados, estar em dia no CAUC (serviço do Tesouro Nacional que mostra se o ente pode receber repasses).",
+      "prazoNota": "Código do programa: 2629120260004. A proposta é cadastrada no Transferegov.br (módulo Discricionárias), buscando por esse código. É preciso ter cadastro no Transferegov.br.",
       "resumo": "Fomentar exclusivamente as ações promovidas pela Diretoria de Articulação e Inovação em Educação Aberta (DIEA) da Capes, especialmente o fomento às atividades da rede de instituições públicas de ensino superior integrantes do Sistema Universidade Aberta do Brasil - UAB.",
       "link": "https://www.gov.br/transferegov/pt-br",
       "linkNota": "No Transferegov.br, procure o programa pelo código 2629120260004.",
@@ -3263,7 +3263,7 @@
       ],
       "modalidade": "Convênio",
       "publico": [
-        "municipio"
+        "estado"
       ],
       "abrangencia": "SP",
       "ufs": [
@@ -3281,7 +3281,7 @@
       "link": "https://www.gov.br/transferegov/pt-br",
       "linkNota": "No Transferegov.br, procure o programa pelo código 2220120260013.",
       "fonte": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56401",
-      "verificadoEm": "2026-12-12",
+      "verificadoEm": "2026-12-16",
       "criterios": [
         {
           "nome": "A Superintendência Regional do Incra no Estado tem autonomia operacional em sua área de jurisdição, sendo de sua competência e responsabilidade julgar a pertinência e a oportunidade acerca da prioriza"
@@ -3312,7 +3312,7 @@
       ],
       "modalidade": "Convênio",
       "publico": [
-        "estado"
+        "municipio"
       ],
       "abrangencia": "PR",
       "ufs": [
@@ -3330,7 +3330,7 @@
       "link": "https://www.gov.br/transferegov/pt-br",
       "linkNota": "No Transferegov.br, procure o programa pelo código 2220120260014.",
       "fonte": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56402",
-      "verificadoEm": "2026-12-10",
+      "verificadoEm": "2026-12-16",
       "criterios": [
         {
           "nome": "A Superintendência Regional do Incra no Estado tem autonomia operacional em sua área de jurisdição, sendo de sua competência e responsabilidade julgar a pertinência e a oportunidade acerca da prioriza"
@@ -3361,7 +3361,7 @@
       ],
       "modalidade": "Convênio",
       "publico": [
-        "municipio"
+        "estado"
       ],
       "abrangencia": "RS",
       "ufs": [
@@ -3379,7 +3379,7 @@
       "link": "https://www.gov.br/transferegov/pt-br",
       "linkNota": "No Transferegov.br, procure o programa pelo código 2220120260016.",
       "fonte": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56404",
-      "verificadoEm": "2026-12-11",
+      "verificadoEm": "2026-12-16",
       "criterios": [
         {
           "nome": "A Superintendência Regional do Incra no Estado tem autonomia operacional em sua área de jurisdição, sendo de sua competência e responsabilidade julgar a pertinência e a oportunidade acerca da prioriza"
@@ -3503,11 +3503,11 @@
       ],
       "modalidade": "Convênio",
       "publico": [
-        "municipio"
+        "estado"
       ],
       "abrangencia": "Não informada",
-      "ufCadastro": "SE",
-      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica SE. Confira no programa antes de propor.",
+      "ufCadastro": "RJ",
+      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica RJ. Confira no programa antes de propor.",
       "moeda": "BRL",
       "valorMax": null,
       "valorNota": "Valores, contrapartida e limites por proposta estão nas regras do programa no Transferegov.br.",
@@ -3565,7 +3565,7 @@
       "link": "https://www.gov.br/transferegov/pt-br",
       "linkNota": "No Transferegov.br, procure o programa pelo código 2220120260048.",
       "fonte": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56676",
-      "verificadoEm": "2026-12-08",
+      "verificadoEm": "2026-12-16",
       "criterios": [
         {
           "nome": "A Superintendência Regional do Incra no Estado tem autonomia operacional em sua área de jurisdição, sendo de sua competência e responsabilidade julgar a pertinência e a oportunidade acerca da prioriza"
@@ -3579,8 +3579,7 @@
       "fluxoContinuo": false,
       "origem": "transferegov",
       "codigoPrograma": "2220120260048",
-      "objeto": "Promover, incentivar e supervisionar a produção agrícola e pecuária, com o emprego de técnicas que possibilitem conjugar maior produtividade com melhoria da qualidade de vida das famílias assentadas. Inclui, ainda, as ações destinadas a garantir o abastecimento e escoamento de produtos agropecuários e de incentivo ao cooperativismo rural.",
-      "arquivoSaiuEm": "2026-12-16"
+      "objeto": "Promover, incentivar e supervisionar a produção agrícola e pecuária, com o emprego de técnicas que possibilitem conjugar maior produtividade com melhoria da qualidade de vida das famílias assentadas. Inclui, ainda, as ações destinadas a garantir o abastecimento e escoamento de produtos agropecuários e de incentivo ao cooperativismo rural."
     },
     "1056721": {
       "id": 1056721,
@@ -3641,7 +3640,7 @@
       ],
       "modalidade": "Convênio",
       "publico": [
-        "municipio"
+        "estado"
       ],
       "abrangencia": "Não informada",
       "ufCadastro": "AL",
@@ -3658,7 +3657,7 @@
       "link": "https://www.gov.br/transferegov/pt-br",
       "linkNota": "No Transferegov.br, procure o programa pelo código 2220320260044.",
       "fonte": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56725",
-      "verificadoEm": "2026-12-12",
+      "verificadoEm": "2026-12-16",
       "criterios": [],
       "docsExtras": [
         "Cadastro de quem vai pedir o recurso atualizado no Transferegov.br"
@@ -3974,8 +3973,8 @@
         "estado"
       ],
       "abrangencia": "Não informada",
-      "ufCadastro": "BA",
-      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica BA. Confira no programa antes de propor.",
+      "ufCadastro": "TO",
+      "abrangenciaNota": "A fonte não informa onde o programa vale. O cadastro indica TO. Confira no programa antes de propor.",
       "moeda": "BRL",
       "valorMax": null,
       "valorNota": "Valores, contrapartida e limites por proposta estão nas regras do programa no Transferegov.br.",
@@ -4487,7 +4486,8 @@
       "fluxoContinuo": false,
       "origem": "transferegov",
       "codigoPrograma": "6900020260073",
-      "objeto": "O programa destina-se a apoiar a implantação, ampliação, reforma, modernização ouadequação de infraestruturas públicas destinadas, de forma predominante, periódica e comprovável, àrealização de:I - feiras e exposições de produtos e serviços;II - rodadas de negócios e encontros empresariais;III - atividades de comercialização e promoção comercial;IV - capacitações, ofi cinas, seminários e ações de educação empreendedora;V - mostras de artesanato, economia criativa, inovação e produção regional;VI - atividades de apoio à formalização, à inovação, à transformação digital e à inserção emmercados; "
+      "objeto": "O programa destina-se a apoiar a implantação, ampliação, reforma, modernização ouadequação de infraestruturas públicas destinadas, de forma predominante, periódica e comprovável, àrealização de:I - feiras e exposições de produtos e serviços;II - rodadas de negócios e encontros empresariais;III - atividades de comercialização e promoção comercial;IV - capacitações, ofi cinas, seminários e ações de educação empreendedora;V - mostras de artesanato, economia criativa, inovação e produção regional;VI - atividades de apoio à formalização, à inovação, à transformação digital e à inserção emmercados; ",
+      "arquivoSaiuEm": "2026-12-16"
     }
   }
 }
