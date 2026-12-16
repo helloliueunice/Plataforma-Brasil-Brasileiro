@@ -1486,7 +1486,13 @@
       "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci39qJBRno6YAbK3q1ik3\"}"
     },
     "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-22-2026/chamada-publica-cnpq-N-22-2026": {
-      "em": "2026-12-15",
+      "em": "2026-12-16",
+      "fonte": "cnpq",
+      "resultado": "erro",
+      "tentativas": 2
+    },
+    "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/chamada-publica-cnpq-N-35-2026": {
+      "em": "2026-12-16",
       "fonte": "cnpq",
       "resultado": "erro",
       "tentativas": 1
@@ -1623,6 +1629,16 @@
     }
   },
   "execucoes": [
+    {
+      "em": "2026-12-16",
+      "fontes": 14,
+      "linksNovos": 2,
+      "candidatos": 0,
+      "descartados": 0,
+      "erros": 6,
+      "pulados": 0,
+      "chamadasApi": 2
+    },
     {
       "em": "2026-12-15",
       "fontes": 14,
@@ -1912,16 +1928,6 @@
       "erros": 19,
       "pulados": 0,
       "chamadasApi": 14
-    },
-    {
-      "em": "2026-11-14",
-      "fontes": 14,
-      "linksNovos": 235,
-      "candidatos": 0,
-      "descartados": 0,
-      "erros": 18,
-      "pulados": 0,
-      "chamadasApi": 15
     }
   ]
 }
