@@ -1492,10 +1492,16 @@
       "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci5zzMjTdQxhT3YbvHzRp\"}"
     },
     "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/chamada-publica-cnpq-N-35-2026": {
-      "em": "2026-12-16",
+      "em": "2026-12-17",
       "fonte": "cnpq",
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci7eYCexhPFCotrPfjSbm\"}"
+    },
+    "https://fapes.es.gov.br/media/Editais/edital-31-2026-programa-nossa-bolsa-2027-e-anexos.pdf?v=1796135836000": {
+      "em": "2026-12-17",
+      "fonte": "fapes",
       "resultado": "erro",
-      "tentativas": 2
+      "tentativas": 1
     }
   },
   "paginas": {
@@ -1629,6 +1635,16 @@
     }
   },
   "execucoes": [
+    {
+      "em": "2026-12-17",
+      "fontes": 14,
+      "linksNovos": 2,
+      "candidatos": 0,
+      "descartados": 0,
+      "erros": 6,
+      "pulados": 0,
+      "chamadasApi": 2
+    },
     {
       "em": "2026-12-16",
       "fontes": 14,
@@ -1913,16 +1929,6 @@
       "em": "2026-11-17",
       "fontes": 14,
       "linksNovos": 222,
-      "candidatos": 0,
-      "descartados": 0,
-      "erros": 18,
-      "pulados": 0,
-      "chamadasApi": 15
-    },
-    {
-      "em": "2026-11-16",
-      "fontes": 14,
-      "linksNovos": 223,
       "candidatos": 0,
       "descartados": 0,
       "erros": 18,
