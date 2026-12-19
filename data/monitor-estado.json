@@ -1498,13 +1498,19 @@
       "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci7eYCexhPFCotrPfjSbm\"}"
     },
     "https://fapes.es.gov.br/media/Editais/edital-31-2026-programa-nossa-bolsa-2027-e-anexos.pdf?v=1796135836000": {
-      "em": "2026-12-18",
+      "em": "2026-12-19",
       "fonte": "fapes",
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiBL9sohajib7fuV167wU\"}"
+    },
+    "https://fapesp.br/18570": {
+      "em": "2026-12-19",
+      "fonte": "fapesp",
       "resultado": "erro",
       "tentativas": 2
     },
-    "https://fapesp.br/18570": {
-      "em": "2026-12-18",
+    "https://fapesp.br/18565": {
+      "em": "2026-12-19",
       "fonte": "fapesp",
       "resultado": "erro",
       "tentativas": 1
@@ -1641,6 +1647,16 @@
     }
   },
   "execucoes": [
+    {
+      "em": "2026-12-19",
+      "fontes": 14,
+      "linksNovos": 3,
+      "candidatos": 0,
+      "descartados": 0,
+      "erros": 7,
+      "pulados": 0,
+      "chamadasApi": 3
+    },
     {
       "em": "2026-12-18",
       "fontes": 14,
@@ -1928,16 +1944,6 @@
       "candidatos": 0,
       "descartados": 0,
       "erros": 19,
-      "pulados": 0,
-      "chamadasApi": 15
-    },
-    {
-      "em": "2026-11-18",
-      "fontes": 14,
-      "linksNovos": 212,
-      "candidatos": 0,
-      "descartados": 0,
-      "erros": 18,
       "pulados": 0,
       "chamadasApi": 15
     }
