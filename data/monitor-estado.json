@@ -1504,16 +1504,16 @@
       "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiBL9sohajib7fuV167wU\"}"
     },
     "https://fapesp.br/18570": {
-      "em": "2026-12-19",
+      "em": "2026-12-20",
+      "fonte": "fapesp",
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDEyEEde7kXua1oAsREZ\"}"
+    },
+    "https://fapesp.br/18565": {
+      "em": "2026-12-20",
       "fonte": "fapesp",
       "resultado": "erro",
       "tentativas": 2
-    },
-    "https://fapesp.br/18565": {
-      "em": "2026-12-19",
-      "fonte": "fapesp",
-      "resultado": "erro",
-      "tentativas": 1
     }
   },
   "paginas": {
@@ -1647,6 +1647,16 @@
     }
   },
   "execucoes": [
+    {
+      "em": "2026-12-20",
+      "fontes": 14,
+      "linksNovos": 2,
+      "candidatos": 0,
+      "descartados": 0,
+      "erros": 7,
+      "pulados": 0,
+      "chamadasApi": 2
+    },
     {
       "em": "2026-12-19",
       "fontes": 14,
@@ -1931,16 +1941,6 @@
       "em": "2026-11-20",
       "fontes": 14,
       "linksNovos": 211,
-      "candidatos": 0,
-      "descartados": 0,
-      "erros": 19,
-      "pulados": 0,
-      "chamadasApi": 15
-    },
-    {
-      "em": "2026-11-19",
-      "fontes": 14,
-      "linksNovos": 210,
       "candidatos": 0,
       "descartados": 0,
       "erros": 19,
