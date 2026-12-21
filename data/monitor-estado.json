@@ -1510,10 +1510,16 @@
       "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDEyEEde7kXua1oAsREZ\"}"
     },
     "https://fapesp.br/18565": {
-      "em": "2026-12-20",
+      "em": "2026-12-21",
       "fonte": "fapesp",
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFTfPsM8T8NB9T79JLzp\"}"
+    },
+    "https://www.faperj.br/rp/downloads/Edital_FAPERJ_N%C2%BA_42_2026_%E2%80%93_Programa_de_Mobilidade_Internacional_FAPERJ-FRAN%C3%87A_(6%C2%AA_edi%C3%A7%C3%A3o).pdf": {
+      "em": "2026-12-21",
+      "fonte": "faperj",
       "resultado": "erro",
-      "tentativas": 2
+      "tentativas": 1
     }
   },
   "paginas": {
@@ -1647,6 +1653,16 @@
     }
   },
   "execucoes": [
+    {
+      "em": "2026-12-21",
+      "fontes": 14,
+      "linksNovos": 2,
+      "candidatos": 0,
+      "descartados": 0,
+      "erros": 12,
+      "pulados": 0,
+      "chamadasApi": 2
+    },
     {
       "em": "2026-12-20",
       "fontes": 14,
@@ -1934,16 +1950,6 @@
       "candidatos": 0,
       "descartados": 0,
       "erros": 27,
-      "pulados": 0,
-      "chamadasApi": 15
-    },
-    {
-      "em": "2026-11-20",
-      "fontes": 14,
-      "linksNovos": 211,
-      "candidatos": 0,
-      "descartados": 0,
-      "erros": 19,
       "pulados": 0,
       "chamadasApi": 15
     }
