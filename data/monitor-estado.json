@@ -940,64 +940,64 @@
       "erro": "API 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\""
     },
     "https://www2.facepe.br/wp-content/uploads/2026/07/Prorrogacao-de-submissao-do-Edital-14.2026-COMPET-Superior-1.pdf": {
-      "em": "2026-11-25",
+      "em": "2026-12-22",
       "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiHB4VNuai4V99u3seU8a\"}"
     },
     "https://www.facepe.br/wp-content/uploads/2026/04/Edital-13_2026_PBPG_2026.2.docx-2.pdf": {
-      "em": "2026-11-25",
+      "em": "2026-12-22",
       "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiHB4cBRgxBurMsh3Ude8\"}"
     },
     "https://www.facepe.br/wp-content/uploads/2026/03/Edital-12-2026-BFP_2026-03-30FNAL-1.pdf": {
-      "em": "2026-11-25",
+      "em": "2026-12-22",
       "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiHB4d9yYWW8QRpeKJJtY\"}"
     },
     "https://www.facepe.br/wp-content/uploads/2026/04/2026.04.06_Global_PE_UK.pdf": {
-      "em": "2026-11-25",
+      "em": "2026-12-22",
       "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiHB4e53KEV1D5zPrXc5T\"}"
     },
     "https://www2.facepe.br/wp-content/uploads/2026/05/Global-PE-UK_Enquadramento-da-Inscricao.docx-Google-Docs-1.pdf": {
-      "em": "2026-11-25",
+      "em": "2026-12-22",
       "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiHB4iZQn5x7FXsxqXhAM\"}"
     },
     "https://www.facepe.br/wp-content/uploads/2026/03/Edital_Catedras__FACEPE.pdf": {
-      "em": "2026-11-25",
+      "em": "2026-12-22",
       "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiHB4k5S3yCsqomr4Rz2m\"}"
     },
     "https://www.facepe.br/wp-content/uploads/2026/03/Edital_PBPP_09_2026-2.pdf": {
-      "em": "2026-11-25",
+      "em": "2026-12-22",
       "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiHB4m2F8rY5vqHBzqYu5\"}"
     },
     "https://www2.facepe.br/wp-content/uploads/2026/08/Edital-FACEPE-09-2026-PBPP-Int-Convocacao-da-Lista-de-Espera.pdf": {
-      "em": "2026-11-25",
+      "em": "2026-12-22",
       "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiHB4muaJaeRLHQszmHSe\"}"
     },
     "https://www.facepe.br/wp-content/uploads/2026/03/2026.03.03-Compet-Mulheres-31.pdf": {
-      "em": "2026-11-25",
+      "em": "2026-12-22",
       "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiHB4oPct7Ev9XhsnyAo6\"}"
     },
     "https://www2.facepe.br/wp-content/uploads/2026/05/Prorrogacao-Cronograma-_-Edital-08_2026-Compet-Mulheres.docx-CORRETO.pdf": {
-      "em": "2026-11-25",
+      "em": "2026-12-22",
       "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiHB4r5LtQy7Z95qrCL5T\"}"
     },
     "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-38-2026/chamada-publica-cnpq-N-38-2026": {
       "em": "2026-11-29",
@@ -1516,8 +1516,32 @@
       "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFTfPsM8T8NB9T79JLzp\"}"
     },
     "https://www.faperj.br/rp/downloads/Edital_FAPERJ_N%C2%BA_42_2026_%E2%80%93_Programa_de_Mobilidade_Internacional_FAPERJ-FRAN%C3%87A_(6%C2%AA_edi%C3%A7%C3%A3o).pdf": {
-      "em": "2026-12-21",
+      "em": "2026-12-22",
       "fonte": "faperj",
+      "resultado": "erro",
+      "tentativas": 2
+    },
+    "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-40-2026/chamada-publica-cnpq-N-40-2026": {
+      "em": "2026-12-22",
+      "fonte": "cnpq",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://www.facepe.br/wp-content/uploads/2026/03/2026.03.03-Pr%C3%B3-Startups-Mulheres-2.pdf": {
+      "em": "2026-12-22",
+      "fonte": "facepe",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://www2.facepe.br/wp-content/uploads/2026/05/Prorrogacao-Cronograma-_-Edital-07_2026-Pro-Startups-Mulheres-que-Inovam.docx-Google-Docs.pdf": {
+      "em": "2026-12-22",
+      "fonte": "facepe",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://www.facepe.br/wp-content/uploads/2026/03/2026.03.03-Pernambucanas-Inovadoras-5.pdf": {
+      "em": "2026-12-22",
+      "fonte": "facepe",
       "resultado": "erro",
       "tentativas": 1
     }
@@ -1653,6 +1677,16 @@
     }
   },
   "execucoes": [
+    {
+      "em": "2026-12-22",
+      "fontes": 14,
+      "linksNovos": 116,
+      "candidatos": 0,
+      "descartados": 0,
+      "erros": 18,
+      "pulados": 0,
+      "chamadasApi": 15
+    },
     {
       "em": "2026-12-21",
       "fontes": 14,
@@ -1937,16 +1971,6 @@
       "em": "2026-11-22",
       "fontes": 14,
       "linksNovos": 197,
-      "candidatos": 0,
-      "descartados": 0,
-      "erros": 27,
-      "pulados": 0,
-      "chamadasApi": 15
-    },
-    {
-      "em": "2026-11-21",
-      "fontes": 14,
-      "linksNovos": 198,
       "candidatos": 0,
       "descartados": 0,
       "erros": 27,
