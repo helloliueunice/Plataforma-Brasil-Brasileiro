@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Fomento//Prazos de editais//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Senad - Programa Território Seguro\, Amazônia Soberana:… 
+ — Radar Fomento
+NAME:Senad - Programa Território Seguro\, Amazônia Soberana:… — Radar
+  Fomento
+X-WR-CALDESC:Prazos de Senad - Programa Território Seguro\, Amazônia Sobe
+ rana: Proteção da Amazônia e da Faixa de Fronteira – Eixo 6 – Fiis 
+ (Ministério da Justiça e Segurança Pública). Confirme sempre no edital
+  oficial.
+DESCRIPTION:Prazos de Senad - Programa Território Seguro\, Amazônia Sober
+ ana: Proteção da Amazônia e da Faixa de Fronteira – Eixo 6 – Fiis (
+ Ministério da Justiça e Segurança Pública). Confirme sempre no edital 
+ oficial.
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:edital-1056726-encerramento@fundosbrasil
+DTSTAMP:20261031T120000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Prazo final: Senad - Programa Território Seguro\, Amazônia Sobera
+ na: Proteção da Amazônia e da Faixa de Fronteira – Eixo 6 – Fiis
+DESCRIPTION:Ministério da Justiça e Segurança Pública · Programa Trans
+ feregov 3000020260025\nValor: valor não informado pela fonte\nQuem pode p
+ articipar: Governo do estado\nCódigo do programa: 3000020260025. A propos
+ ta é cadastrada no Transferegov.br (módulo Discricionárias)\, buscando 
+ por esse código. É preciso ter cadastro no Transferegov.br e\, para pref
+ eituras e estados\, estar em dia no CAUC (serviço do Tesouro Nacional que
+  mostra se o ente pode receber repasses).\nPágina do edital: https://hell
+ oliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/senad-programa-t
+ erritorio-seguro-amazonia-soberana-protecao-da-1056726/\nConfirme data e h
+ orário limite no edital oficial: https://www.gov.br/transferegov/pt-br
+URL:https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/s
+ enad-programa-territorio-seguro-amazonia-soberana-protecao-da-1056726/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Faltam 7 dias: Prazo final — Senad - Programa Território Seg
+ uro\, Amazônia Soberana: Proteção da Amazônia e da Faixa de Fronteira 
+ – Eixo 6 – Fiis
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Amanhã: Prazo final — Senad - Programa Território Seguro\, 
+ Amazônia Soberana: Proteção da Amazônia e da Faixa de Fronteira – Ei
+ xo 6 – Fiis
+END:VALARM
+END:VEVENT
+END:VCALENDAR
