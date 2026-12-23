@@ -1516,31 +1516,91 @@
       "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFTfPsM8T8NB9T79JLzp\"}"
     },
     "https://www.faperj.br/rp/downloads/Edital_FAPERJ_N%C2%BA_42_2026_%E2%80%93_Programa_de_Mobilidade_Internacional_FAPERJ-FRAN%C3%87A_(6%C2%AA_edi%C3%A7%C3%A3o).pdf": {
-      "em": "2026-12-22",
+      "em": "2026-12-23",
       "fonte": "faperj",
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiK4GLe4tXeo2qWzd8LM9\"}"
+    },
+    "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-40-2026/chamada-publica-cnpq-N-40-2026": {
+      "em": "2026-12-23",
+      "fonte": "cnpq",
       "resultado": "erro",
       "tentativas": 2
     },
-    "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-40-2026/chamada-publica-cnpq-N-40-2026": {
-      "em": "2026-12-22",
-      "fonte": "cnpq",
-      "resultado": "erro",
-      "tentativas": 1
-    },
     "https://www.facepe.br/wp-content/uploads/2026/03/2026.03.03-Pr%C3%B3-Startups-Mulheres-2.pdf": {
-      "em": "2026-12-22",
+      "em": "2026-12-23",
       "fonte": "facepe",
       "resultado": "erro",
-      "tentativas": 1
+      "tentativas": 2
     },
     "https://www2.facepe.br/wp-content/uploads/2026/05/Prorrogacao-Cronograma-_-Edital-07_2026-Pro-Startups-Mulheres-que-Inovam.docx-Google-Docs.pdf": {
-      "em": "2026-12-22",
+      "em": "2026-12-23",
+      "fonte": "facepe",
+      "resultado": "erro",
+      "tentativas": 2
+    },
+    "https://www.facepe.br/wp-content/uploads/2026/03/2026.03.03-Pernambucanas-Inovadoras-5.pdf": {
+      "em": "2026-12-23",
+      "fonte": "facepe",
+      "resultado": "erro",
+      "tentativas": 2
+    },
+    "https://www2.facepe.br/wp-content/uploads/2026/12/Edital_FACEPE_40_2026_PBPP_Interior_2027-1.pdf": {
+      "em": "2026-12-23",
       "fonte": "facepe",
       "resultado": "erro",
       "tentativas": 1
     },
-    "https://www.facepe.br/wp-content/uploads/2026/03/2026.03.03-Pernambucanas-Inovadoras-5.pdf": {
-      "em": "2026-12-22",
+    "https://www2.facepe.br/wp-content/uploads/2026/12/36_2026_EDITAL_FACEPE_CT_I_nos_Museus_de_PE_2027-1.pdf": {
+      "em": "2026-12-23",
+      "fonte": "facepe",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://www.facepe.br/wp-content/uploads/2026/02/Edital_04_2026_Conex%C3%A3o-PE-Sichuan-1.pdf": {
+      "em": "2026-12-23",
+      "fonte": "facepe",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://www.facepe.br/wp-content/uploads/2026/02/Rodada-1-Edital-04-2026-Conex%C3%A3o-PE-Sichuan.pdf": {
+      "em": "2026-12-23",
+      "fonte": "facepe",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://www.facepe.br/wp-content/uploads/2026/02/Edital_FACEPE_03_2026_JornadaPIBIC_e_PRF.pdf": {
+      "em": "2026-12-23",
+      "fonte": "facepe",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://www.facepe.br/wp-content/uploads/2026/02/FACEPE_Premio_CONFAP_2026_02.pdf": {
+      "em": "2026-12-23",
+      "fonte": "facepe",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://www.facepe.br/wp-content/uploads/2026/01/Edital_FACEPE_01_2026_PIBIC_2026.pdf": {
+      "em": "2026-12-23",
+      "fonte": "facepe",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://www.facepe.br/wp-content/uploads/2025/11/2025.11.28-Compet-Solu%C3%A7%C3%B5es.pdf": {
+      "em": "2026-12-23",
+      "fonte": "facepe",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://www.facepe.br/wp-content/uploads/2026/02/Enquadramento_Edital-42-2025.docx-Google-Docs.pdf": {
+      "em": "2026-12-23",
+      "fonte": "facepe",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://www.facepe.br/wp-content/uploads/2026/01/Edital-42-2025-Compet-Soluc%CC%A7o%CC%83es_Prorrogac%CC%A7a%CC%83o-Cronograma.docx.pdf": {
+      "em": "2026-12-23",
       "fonte": "facepe",
       "resultado": "erro",
       "tentativas": 1
@@ -1677,6 +1737,16 @@
     }
   },
   "execucoes": [
+    {
+      "em": "2026-12-23",
+      "fontes": 14,
+      "linksNovos": 108,
+      "candidatos": 0,
+      "descartados": 0,
+      "erros": 18,
+      "pulados": 0,
+      "chamadasApi": 15
+    },
     {
       "em": "2026-12-22",
       "fontes": 14,
@@ -1964,16 +2034,6 @@
       "candidatos": 0,
       "descartados": 0,
       "erros": 26,
-      "pulados": 0,
-      "chamadasApi": 15
-    },
-    {
-      "em": "2026-11-22",
-      "fontes": 14,
-      "linksNovos": 197,
-      "candidatos": 0,
-      "descartados": 0,
-      "erros": 27,
       "pulados": 0,
       "chamadasApi": 15
     }
