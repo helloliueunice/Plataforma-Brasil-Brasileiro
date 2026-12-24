@@ -331,6 +331,16 @@
       "link": "https://www.gov.br/transferegov/pt-br",
       "etapaPrazo": null
     },
+    "1055947": {
+      "titulo": "Senasp - Programa Brasil Contra o Crime Organizado – Eixos 1, 2, 3 e 5 – Fiis",
+      "abertura": "2026-07-20",
+      "encerramento": "2026-12-31",
+      "propostaCompleta": null,
+      "valorMax": null,
+      "valorTotal": null,
+      "link": "https://www.gov.br/transferegov/pt-br",
+      "etapaPrazo": null
+    },
     "1055950": {
       "titulo": "Senasp - Dicricionária - 21BQ - Piauí - Construção do Núcleo Regional de Polícia Científica (Floriano - PI)",
       "abertura": "2026-12-03",
@@ -353,16 +363,6 @@
     },
     "1055990": {
       "titulo": "Ação 00SX - Apoio a Projetos de Desenvolvimento Sustentável Local Integrado - RP2",
-      "abertura": "2026-02-19",
-      "encerramento": "2026-12-31",
-      "propostaCompleta": null,
-      "valorMax": null,
-      "valorTotal": null,
-      "link": "https://www.gov.br/transferegov/pt-br",
-      "etapaPrazo": null
-    },
-    "1055992": {
-      "titulo": "Ação 214S - Rotas de Integração Nacional - RP2",
       "abertura": "2026-02-19",
       "encerramento": "2026-12-31",
       "propostaCompleta": null,
@@ -394,26 +394,6 @@
     "1056046": {
       "titulo": "Fomento ao Setor Agropecuário - Propostas Voluntárias - Termo de Fomento",
       "abertura": "2026-02-09",
-      "encerramento": "2026-12-31",
-      "propostaCompleta": null,
-      "valorMax": null,
-      "valorTotal": null,
-      "link": "https://www.gov.br/transferegov/pt-br",
-      "etapaPrazo": null
-    },
-    "1056079": {
-      "titulo": "Programa Nacional de Estradas Rurais - PRONER",
-      "abertura": "2026-02-11",
-      "encerramento": "2026-12-31",
-      "propostaCompleta": null,
-      "valorMax": null,
-      "valorTotal": null,
-      "link": "https://www.gov.br/transferegov/pt-br",
-      "etapaPrazo": null
-    },
-    "1056107": {
-      "titulo": "Fomento ao Setor Agropecuário - Proposta Voluntária - Obras de Fomento",
-      "abertura": "2026-02-10",
       "encerramento": "2026-12-31",
       "propostaCompleta": null,
       "valorMax": null,
@@ -505,6 +485,16 @@
       "titulo": "Ação 00SX - Apoio a Projetos de Desenvolvimento Sustentável Local Integrado - RP2",
       "abertura": "2026-05-15",
       "encerramento": "2026-12-31",
+      "propostaCompleta": null,
+      "valorMax": null,
+      "valorTotal": null,
+      "link": "https://www.gov.br/transferegov/pt-br",
+      "etapaPrazo": null
+    },
+    "1056716": {
+      "titulo": "Senappen - Programa Brasil Contra o Crime Organizado – Eixo 4 – Fiis",
+      "abertura": "2026-07-20",
+      "encerramento": "2026-12-30",
       "propostaCompleta": null,
       "valorMax": null,
       "valorTotal": null,
