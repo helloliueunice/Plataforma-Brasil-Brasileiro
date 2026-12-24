@@ -1528,79 +1528,91 @@
       "tentativas": 2
     },
     "https://www.facepe.br/wp-content/uploads/2026/03/2026.03.03-Pr%C3%B3-Startups-Mulheres-2.pdf": {
-      "em": "2026-12-23",
+      "em": "2026-12-24",
       "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiLwdAKj8JkXgvzkxyRMK\"}"
     },
     "https://www2.facepe.br/wp-content/uploads/2026/05/Prorrogacao-Cronograma-_-Edital-07_2026-Pro-Startups-Mulheres-que-Inovam.docx-Google-Docs.pdf": {
-      "em": "2026-12-23",
+      "em": "2026-12-24",
       "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiLwdEVkSPa8wyWgPh39P\"}"
     },
     "https://www.facepe.br/wp-content/uploads/2026/03/2026.03.03-Pernambucanas-Inovadoras-5.pdf": {
-      "em": "2026-12-23",
+      "em": "2026-12-24",
+      "fonte": "facepe",
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiLwdH3JfNYFPbAoLkZ9i\"}"
+    },
+    "https://www2.facepe.br/wp-content/uploads/2026/12/Edital_FACEPE_40_2026_PBPP_Interior_2027-1.pdf": {
+      "em": "2026-12-24",
       "fonte": "facepe",
       "resultado": "erro",
       "tentativas": 2
     },
-    "https://www2.facepe.br/wp-content/uploads/2026/12/Edital_FACEPE_40_2026_PBPP_Interior_2027-1.pdf": {
-      "em": "2026-12-23",
-      "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 1
-    },
     "https://www2.facepe.br/wp-content/uploads/2026/12/36_2026_EDITAL_FACEPE_CT_I_nos_Museus_de_PE_2027-1.pdf": {
-      "em": "2026-12-23",
+      "em": "2026-12-24",
       "fonte": "facepe",
       "resultado": "erro",
-      "tentativas": 1
+      "tentativas": 2
     },
     "https://www.facepe.br/wp-content/uploads/2026/02/Edital_04_2026_Conex%C3%A3o-PE-Sichuan-1.pdf": {
-      "em": "2026-12-23",
+      "em": "2026-12-24",
       "fonte": "facepe",
       "resultado": "erro",
-      "tentativas": 1
+      "tentativas": 2
     },
     "https://www.facepe.br/wp-content/uploads/2026/02/Rodada-1-Edital-04-2026-Conex%C3%A3o-PE-Sichuan.pdf": {
-      "em": "2026-12-23",
+      "em": "2026-12-24",
       "fonte": "facepe",
       "resultado": "erro",
-      "tentativas": 1
+      "tentativas": 2
     },
     "https://www.facepe.br/wp-content/uploads/2026/02/Edital_FACEPE_03_2026_JornadaPIBIC_e_PRF.pdf": {
-      "em": "2026-12-23",
+      "em": "2026-12-24",
       "fonte": "facepe",
       "resultado": "erro",
-      "tentativas": 1
+      "tentativas": 2
     },
     "https://www.facepe.br/wp-content/uploads/2026/02/FACEPE_Premio_CONFAP_2026_02.pdf": {
-      "em": "2026-12-23",
+      "em": "2026-12-24",
       "fonte": "facepe",
       "resultado": "erro",
-      "tentativas": 1
+      "tentativas": 2
     },
     "https://www.facepe.br/wp-content/uploads/2026/01/Edital_FACEPE_01_2026_PIBIC_2026.pdf": {
-      "em": "2026-12-23",
+      "em": "2026-12-24",
       "fonte": "facepe",
       "resultado": "erro",
-      "tentativas": 1
+      "tentativas": 2
     },
     "https://www.facepe.br/wp-content/uploads/2025/11/2025.11.28-Compet-Solu%C3%A7%C3%B5es.pdf": {
-      "em": "2026-12-23",
+      "em": "2026-12-24",
       "fonte": "facepe",
       "resultado": "erro",
-      "tentativas": 1
+      "tentativas": 2
     },
     "https://www.facepe.br/wp-content/uploads/2026/02/Enquadramento_Edital-42-2025.docx-Google-Docs.pdf": {
-      "em": "2026-12-23",
+      "em": "2026-12-24",
+      "fonte": "facepe",
+      "resultado": "erro",
+      "tentativas": 2
+    },
+    "https://www.facepe.br/wp-content/uploads/2026/01/Edital-42-2025-Compet-Soluc%CC%A7o%CC%83es_Prorrogac%CC%A7a%CC%83o-Cronograma.docx.pdf": {
+      "em": "2026-12-24",
+      "fonte": "facepe",
+      "resultado": "erro",
+      "tentativas": 2
+    },
+    "https://www2.facepe.br/wp-content/uploads/2026/12/Edital_FACEPE_39-2026_BIA_-_Bolsa_de_Incentivo_Academico.pdf": {
+      "em": "2026-12-24",
       "fonte": "facepe",
       "resultado": "erro",
       "tentativas": 1
     },
-    "https://www.facepe.br/wp-content/uploads/2026/01/Edital-42-2025-Compet-Soluc%CC%A7o%CC%83es_Prorrogac%CC%A7a%CC%83o-Cronograma.docx.pdf": {
-      "em": "2026-12-23",
+    "https://www.facepe.br/wp-content/uploads/2026/02/HOMOLOGA%C3%87%C3%83O-DAS-INSCRI%C3%87%C3%95ES-EDITAL-41-2025-ELEI%C3%87%C3%83O-MCS.pdf": {
+      "em": "2026-12-24",
       "fonte": "facepe",
       "resultado": "erro",
       "tentativas": 1
@@ -1737,6 +1749,16 @@
     }
   },
   "execucoes": [
+    {
+      "em": "2026-12-24",
+      "fontes": 14,
+      "linksNovos": 107,
+      "candidatos": 0,
+      "descartados": 0,
+      "erros": 20,
+      "pulados": 0,
+      "chamadasApi": 15
+    },
     {
       "em": "2026-12-23",
       "fontes": 14,
@@ -2021,16 +2043,6 @@
       "em": "2026-11-24",
       "fontes": 14,
       "linksNovos": 187,
-      "candidatos": 0,
-      "descartados": 0,
-      "erros": 26,
-      "pulados": 0,
-      "chamadasApi": 15
-    },
-    {
-      "em": "2026-11-23",
-      "fontes": 14,
-      "linksNovos": 198,
       "candidatos": 0,
       "descartados": 0,
       "erros": 26,
