@@ -1630,79 +1630,91 @@
       "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiSbVmN76p1hywzoHjfMs\"}"
     },
     "https://www.facepe.br/wp-content/uploads/2026/02/Enquadramento_BIA40_2025-1.pdf": {
-      "em": "2026-12-27",
+      "em": "2026-12-28",
       "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiUodg7ikxKkKyx9pbxPG\"}"
     },
     "https://www.facepe.br/wp-content/uploads/2025/12/Edital_FACEPE_40-2025_BIA_-_Bolsa_de_Incentivo_Academico.pdf": {
-      "em": "2026-12-27",
+      "em": "2026-12-28",
       "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiUodhamxXS836MGKx37s\"}"
     },
     "https://www.facepe.br/wp-content/uploads/2025/10/39_2025_EDITAL_FACEPE_CTI-nos-Museus-de-PE-2026-1.pdf": {
-      "em": "2026-12-27",
+      "em": "2026-12-28",
       "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiUodiW651zpHbzNtm3SK\"}"
     },
     "https://www.facepe.br/wp-content/uploads/2025/10/EDITAL_PNT_ANO_XV___03.11.2025-DEFINITIVO1.pdf": {
-      "em": "2026-12-27",
+      "em": "2026-12-28",
       "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiUodk27qRnU4fF1vhqVL\"}"
     },
     "https://www.facepe.br/wp-content/uploads/2026/04/LISTA-PARCIAL-PREMIADOS-PNT-XV-1.pdf": {
-      "em": "2026-12-27",
+      "em": "2026-12-28",
       "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiUodksipTMjMhrhvCk1A\"}"
     },
     "https://www.facepe.br/wp-content/uploads/2025/11/Resultaado_Preliminar_Desafios_Gov.pdf": {
-      "em": "2026-12-27",
+      "em": "2026-12-28",
       "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiUodmo2QcfTFwRyBgjBY\"}"
     },
     "https://www.facepe.br/wp-content/uploads/2025/09/2025.09.22-Desafios-Gov-1.pdf": {
-      "em": "2026-12-27",
+      "em": "2026-12-28",
       "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiUodng7uZULg8CL79zN6\"}"
     },
     "https://www.facepe.br/wp-content/uploads/2025/10/2025.10.27-Desafios-Gov-Cronograma-Ajustado.pdf": {
-      "em": "2026-12-27",
+      "em": "2026-12-28",
       "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiUodoXTxh73XgdZAsQud\"}"
     },
     "https://www.facepe.br/wp-content/uploads/2025/12/Cronograma-apo%CC%81s-a-prorrogac%CC%A7a%CC%83o_Edital-N-33_2025-Inovacao-Aberta-para-Desafios-Sociais.pdf": {
-      "em": "2026-12-27",
+      "em": "2026-12-28",
       "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiUodpRn6hTUbRakHTWYM\"}"
     },
     "https://www.facepe.br/wp-content/uploads/2025/09/2025.09.22-Desafios-Sociais-1.pdf": {
-      "em": "2026-12-27",
+      "em": "2026-12-28",
       "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiUodqKrUBPbiUUM4b7zF\"}"
     },
     "https://www.facepe.br/wp-content/uploads/2026/03/Convoca%C3%A7%C3%A3o-de-Lista-de-Espera-do-Edital-33.2025-Desafios-Sociais-1.pdf": {
-      "em": "2026-12-27",
+      "em": "2026-12-28",
+      "fonte": "facepe",
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiUodrEBbwJJdUPAePXyS\"}"
+    },
+    "https://www.facepe.br/wp-content/uploads/2025/12/2.12_Edital_CENTELHA-PE-3_FACEPE_Prorrogacao-Fase1__assinado-1.pdf": {
+      "em": "2026-12-28",
       "fonte": "facepe",
       "resultado": "erro",
       "tentativas": 2
     },
-    "https://www.facepe.br/wp-content/uploads/2025/12/2.12_Edital_CENTELHA-PE-3_FACEPE_Prorrogacao-Fase1__assinado-1.pdf": {
-      "em": "2026-12-27",
+    "https://www.facepe.br/wp-content/uploads/2025/12/2.14_Cronograma_CENTELHA-PE-3_Facepe_Prorrogacao-Fase1_assinado.pdf": {
+      "em": "2026-12-28",
       "fonte": "facepe",
+      "resultado": "erro",
+      "tentativas": 2
+    },
+    "https://fapes.es.gov.br/projeto-capixaba-e-um-dos-27-selecionados-no-brasil-para-edital-de-pesquisa-e-inovacao-da-uniao-europeia": {
+      "em": "2026-12-28",
+      "fonte": "fapes",
       "resultado": "erro",
       "tentativas": 1
     },
-    "https://www.facepe.br/wp-content/uploads/2025/12/2.14_Cronograma_CENTELHA-PE-3_Facepe_Prorrogacao-Fase1_assinado.pdf": {
-      "em": "2026-12-27",
+    "https://www.facepe.br/wp-content/uploads/2025/10/2.12-Edital-Centelha-3_FACEPE_Versao-30Outubro2025-1.pdf": {
+      "em": "2026-12-28",
       "fonte": "facepe",
       "resultado": "erro",
       "tentativas": 1
@@ -1839,6 +1851,16 @@
     }
   },
   "execucoes": [
+    {
+      "em": "2026-12-28",
+      "fontes": 14,
+      "linksNovos": 91,
+      "candidatos": 0,
+      "descartados": 0,
+      "erros": 18,
+      "pulados": 0,
+      "chamadasApi": 15
+    },
     {
       "em": "2026-12-27",
       "fontes": 14,
@@ -2126,16 +2148,6 @@
       "candidatos": 0,
       "descartados": 0,
       "erros": 28,
-      "pulados": 0,
-      "chamadasApi": 15
-    },
-    {
-      "em": "2026-11-27",
-      "fontes": 14,
-      "linksNovos": 71,
-      "candidatos": 0,
-      "descartados": 0,
-      "erros": 20,
       "pulados": 0,
       "chamadasApi": 15
     }
