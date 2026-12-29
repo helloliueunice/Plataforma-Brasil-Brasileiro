@@ -1696,25 +1696,91 @@
       "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiUodrEBbwJJdUPAePXyS\"}"
     },
     "https://www.facepe.br/wp-content/uploads/2025/12/2.12_Edital_CENTELHA-PE-3_FACEPE_Prorrogacao-Fase1__assinado-1.pdf": {
-      "em": "2026-12-28",
+      "em": "2026-12-29",
       "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiWUYFDB7XVKCvie2Y1dn\"}"
     },
     "https://www.facepe.br/wp-content/uploads/2025/12/2.14_Cronograma_CENTELHA-PE-3_Facepe_Prorrogacao-Fase1_assinado.pdf": {
-      "em": "2026-12-28",
+      "em": "2026-12-29",
+      "fonte": "facepe",
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiWUYGQrdW1UaEBcatvr1\"}"
+    },
+    "https://fapes.es.gov.br/projeto-capixaba-e-um-dos-27-selecionados-no-brasil-para-edital-de-pesquisa-e-inovacao-da-uniao-europeia": {
+      "em": "2026-12-29",
+      "fonte": "fapes",
+      "resultado": "erro",
+      "tentativas": 2
+    },
+    "https://www.facepe.br/wp-content/uploads/2025/10/2.12-Edital-Centelha-3_FACEPE_Versao-30Outubro2025-1.pdf": {
+      "em": "2026-12-29",
       "fonte": "facepe",
       "resultado": "erro",
       "tentativas": 2
     },
-    "https://fapes.es.gov.br/projeto-capixaba-e-um-dos-27-selecionados-no-brasil-para-edital-de-pesquisa-e-inovacao-da-uniao-europeia": {
-      "em": "2026-12-28",
-      "fonte": "fapes",
+    "https://www2.facepe.br/wp-content/uploads/2026/11/2026.11.11_2.12_Edital_Centelha_PE_3_FACEPE_Prorrogacao2_Contratacao_Pendente_Aprovacao_Finep-Certi_assinado_assinado.pdf": {
+      "em": "2026-12-29",
+      "fonte": "facepe",
       "resultado": "erro",
       "tentativas": 1
     },
-    "https://www.facepe.br/wp-content/uploads/2025/10/2.12-Edital-Centelha-3_FACEPE_Versao-30Outubro2025-1.pdf": {
-      "em": "2026-12-28",
+    "https://www2.facepe.br/wp-content/uploads/2026/11/2026.11.11_2.14_Cronograma_29_-_FACEPE_3_Prorrogacao2_Contratacao_Pendente_Aprovacao_Finep-Certi_assinado_assinado.pdf": {
+      "em": "2026-12-29",
+      "fonte": "facepe",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://www2.facepe.br/wp-content/uploads/2026/09/Aviso_de_contratar_Dispensa-Licitacao_Centelha-PE-3_prorrogacao.pdf": {
+      "em": "2026-12-29",
+      "fonte": "facepe",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://www2.facepe.br/wp-content/uploads/2026/09/Aviso_de_contratar_Dispensa-Licitacao_Centelha-PE-3.docx.pdf": {
+      "em": "2026-12-29",
+      "fonte": "facepe",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://www2.facepe.br/wp-content/uploads/2026/08/Cronograma_3_Fase___Edital_18.3_2025___Pro_Startups_Operacao.pdf": {
+      "em": "2026-12-29",
+      "fonte": "facepe",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://www2.facepe.br/wp-content/uploads/2026/05/0_Centelha-PE-3_Lista-Final-de-Aprovadas-da-Fase-2_28.05.2026.docx-Google-Docs-1.pdf": {
+      "em": "2026-12-29",
+      "fonte": "facepe",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://www2.facepe.br/wp-content/uploads/2026/05/2.14_Cronograma_Edital_-_FACEPE_-_Proposta_Prorrogacao_05Maio2026.docx_-_Google_Docs_assinado_assinado.pdf": {
+      "em": "2026-12-29",
+      "fonte": "facepe",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://www.facepe.br/wp-content/uploads/2026/03/0_Centelha-PE-3_Lista-Final-de-Aprovadas-da-Fase-1_24.03.2026-11.pdf": {
+      "em": "2026-12-29",
+      "fonte": "facepe",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://www.facepe.br/wp-content/uploads/2026/02/0_Centelha-PE-3_Lista-Preliminar-de-Aprovadas-da-Fase-1_26.02.2026-1.pdf": {
+      "em": "2026-12-29",
+      "fonte": "facepe",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://www.facepe.br/wp-content/uploads/2025/11/Edital_FACEPE_30-2025_Programa_Jovem_Pesca_Artesanal-4.pdf": {
+      "em": "2026-12-29",
+      "fonte": "facepe",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://www.facepe.br/wp-content/uploads/2025/05/2025.05.26-Espa%C3%A7os-Cria-Atualizado-em-2025.06.03.pdf": {
+      "em": "2026-12-29",
       "fonte": "facepe",
       "resultado": "erro",
       "tentativas": 1
@@ -1851,6 +1917,16 @@
     }
   },
   "execucoes": [
+    {
+      "em": "2026-12-29",
+      "fontes": 14,
+      "linksNovos": 80,
+      "candidatos": 0,
+      "descartados": 0,
+      "erros": 18,
+      "pulados": 0,
+      "chamadasApi": 15
+    },
     {
       "em": "2026-12-28",
       "fontes": 14,
@@ -2138,16 +2214,6 @@
       "candidatos": 0,
       "descartados": 0,
       "erros": 20,
-      "pulados": 0,
-      "chamadasApi": 15
-    },
-    {
-      "em": "2026-11-28",
-      "fontes": 14,
-      "linksNovos": 70,
-      "candidatos": 0,
-      "descartados": 0,
-      "erros": 28,
       "pulados": 0,
       "chamadasApi": 15
     }
