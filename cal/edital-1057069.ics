@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Fomento//Prazos de editais//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:00352020250007 - Defesa Agropecuária - Produção do Morango 
+ — Radar Fomento
+NAME:00352020250007 - Defesa Agropecuária - Produção do Morango — Rada
+ r Fomento
+X-WR-CALDESC:Prazos de 00352020250007 - Defesa Agropecuária - Produção d
+ o Morango (Ministério da Agricultura e Pecuária). Confirme sempre no edi
+ tal oficial.
+DESCRIPTION:Prazos de 00352020250007 - Defesa Agropecuária - Produção do
+  Morango (Ministério da Agricultura e Pecuária). Confirme sempre no edit
+ al oficial.
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:edital-1057069-encerramento@fundosbrasil
+DTSTAMP:20261031T120000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Prazo final: 00352020250007 - Defesa Agropecuária - Produção do 
+ Morango
+DESCRIPTION:Ministério da Agricultura e Pecuária · Programa Transferegov
+  2220220260045\nValor: valor não informado pela fonte\nQuem pode particip
+ ar: ONG/associação\nCódigo do programa: 2220220260045. A proposta é ca
+ dastrada no Transferegov.br (módulo Discricionárias)\, buscando por esse
+  código. É preciso ter cadastro no Transferegov.br.\nPágina do edital: 
+ https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/0035
+ 2020250007-defesa-agropecuaria-producao-do-morango-1057069/\nConfirme data
+  e horário limite no edital oficial: https://www.gov.br/transferegov/pt-b
+ r
+URL:https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/0
+ 0352020250007-defesa-agropecuaria-producao-do-morango-1057069/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Faltam 7 dias: Prazo final — 00352020250007 - Defesa Agropecu
+ ária - Produção do Morango
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Amanhã: Prazo final — 00352020250007 - Defesa Agropecuária 
+ - Produção do Morango
+END:VALARM
+END:VEVENT
+END:VCALENDAR
