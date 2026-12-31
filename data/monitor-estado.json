@@ -1720,70 +1720,70 @@
       "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiYLyMkLpUs6qPfiD67UJ\"}"
     },
     "https://www2.facepe.br/wp-content/uploads/2026/11/2026.11.11_2.12_Edital_Centelha_PE_3_FACEPE_Prorrogacao2_Contratacao_Pendente_Aprovacao_Finep-Certi_assinado_assinado.pdf": {
-      "em": "2026-12-30",
+      "em": "2026-12-31",
       "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiaFT4bK8Qkihjw4vwnNi\"}"
     },
     "https://www2.facepe.br/wp-content/uploads/2026/11/2026.11.11_2.14_Cronograma_29_-_FACEPE_3_Prorrogacao2_Contratacao_Pendente_Aprovacao_Finep-Certi_assinado_assinado.pdf": {
-      "em": "2026-12-30",
+      "em": "2026-12-31",
       "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiaFT5gnvLbRNgrn8aLfZ\"}"
     },
     "https://www2.facepe.br/wp-content/uploads/2026/09/Aviso_de_contratar_Dispensa-Licitacao_Centelha-PE-3_prorrogacao.pdf": {
-      "em": "2026-12-30",
+      "em": "2026-12-31",
       "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiaFT6pGHijhTjGC8QBxN\"}"
     },
     "https://www2.facepe.br/wp-content/uploads/2026/09/Aviso_de_contratar_Dispensa-Licitacao_Centelha-PE-3.docx.pdf": {
-      "em": "2026-12-30",
+      "em": "2026-12-31",
       "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiaFT7szuE6jYTbpZrG6m\"}"
     },
     "https://www2.facepe.br/wp-content/uploads/2026/08/Cronograma_3_Fase___Edital_18.3_2025___Pro_Startups_Operacao.pdf": {
-      "em": "2026-12-30",
+      "em": "2026-12-31",
       "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiaFT91ik1B8UYmjKYgNH\"}"
     },
     "https://www2.facepe.br/wp-content/uploads/2026/05/0_Centelha-PE-3_Lista-Final-de-Aprovadas-da-Fase-2_28.05.2026.docx-Google-Docs-1.pdf": {
-      "em": "2026-12-30",
+      "em": "2026-12-31",
       "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiaFTA9C6hNs6eFhYRX8s\"}"
     },
     "https://www2.facepe.br/wp-content/uploads/2026/05/2.14_Cronograma_Edital_-_FACEPE_-_Proposta_Prorrogacao_05Maio2026.docx_-_Google_Docs_assinado_assinado.pdf": {
-      "em": "2026-12-30",
+      "em": "2026-12-31",
       "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiaFTBMciceyd5NKb6H3G\"}"
     },
     "https://www.facepe.br/wp-content/uploads/2026/03/0_Centelha-PE-3_Lista-Final-de-Aprovadas-da-Fase-1_24.03.2026-11.pdf": {
-      "em": "2026-12-30",
+      "em": "2026-12-31",
       "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiaFTJT1ALb9gZhepHkCQ\"}"
     },
     "https://www.facepe.br/wp-content/uploads/2026/02/0_Centelha-PE-3_Lista-Preliminar-de-Aprovadas-da-Fase-1_26.02.2026-1.pdf": {
-      "em": "2026-12-30",
+      "em": "2026-12-31",
       "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiaFTLFtwXf5fV48v8vsX\"}"
     },
     "https://www.facepe.br/wp-content/uploads/2025/11/Edital_FACEPE_30-2025_Programa_Jovem_Pesca_Artesanal-4.pdf": {
-      "em": "2026-12-30",
+      "em": "2026-12-31",
       "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiaFTMPcHQ6eZHtEAstzR\"}"
     },
     "https://www.facepe.br/wp-content/uploads/2025/05/2025.05.26-Espa%C3%A7os-Cria-Atualizado-em-2025.06.03.pdf": {
-      "em": "2026-12-30",
+      "em": "2026-12-31",
       "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiaFTNWpUsVVHYFWHWDw8\"}"
     },
     "https://www.facepe.br/wp-content/uploads/2025/11/2025.10.31_Transforma_PE_Adendo_2.pdf": {
       "em": "2026-12-30",
@@ -1793,6 +1793,30 @@
     },
     "https://www.facepe.br/wp-content/uploads/2025/10/ENQUADRAMENTO_Transforma-PE.pdf": {
       "em": "2026-12-30",
+      "fonte": "facepe",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://www.faperj.br/rp/downloads/Edital_FAPERJ_N%C2%BA_43_2026_%E2%80%93_Programa_Luiz_Pinguelli_Rosa_de_Apoio_%C3%A0_Mobilidade_e_Instala%C3%A7%C3%A3o_de_Pesquisadores_Origin%C3%A1rios_de_Regi%C3%B5es_em_Conflito_ou_Refugiados_-_4%C2%AA_edi%C3%A7%C3%A3o_-_2027-2028.pdf": {
+      "em": "2026-12-31",
+      "fonte": "faperj",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://fapes.es.gov.br/media/Editais/edital-fapes-no-32-2026-profix-es-2027-assinado.pdf?v=1798640719580": {
+      "em": "2026-12-31",
+      "fonte": "fapes",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://www2.facepe.br/wp-content/uploads/2026/12/Edital_42_2026_Pernambuco-Sichuan.docx.pdf": {
+      "em": "2026-12-31",
+      "fonte": "facepe",
+      "resultado": "erro",
+      "tentativas": 1
+    },
+    "https://www2.facepe.br/wp-content/uploads/2026/12/Edital-41_2026_PBFP_final.pdf": {
+      "em": "2026-12-31",
       "fonte": "facepe",
       "resultado": "erro",
       "tentativas": 1
@@ -1929,6 +1953,16 @@
     }
   },
   "execucoes": [
+    {
+      "em": "2026-12-31",
+      "fontes": 14,
+      "linksNovos": 80,
+      "candidatos": 0,
+      "descartados": 0,
+      "erros": 19,
+      "pulados": 0,
+      "chamadasApi": 15
+    },
     {
       "em": "2026-12-30",
       "fontes": 14,
@@ -2216,16 +2250,6 @@
       "candidatos": 0,
       "descartados": 0,
       "erros": 19,
-      "pulados": 0,
-      "chamadasApi": 15
-    },
-    {
-      "em": "2026-11-30",
-      "fontes": 14,
-      "linksNovos": 56,
-      "candidatos": 0,
-      "descartados": 0,
-      "erros": 27,
       "pulados": 0,
       "chamadasApi": 15
     }
