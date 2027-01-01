@@ -2,20 +2,12 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>Radar Fomento — editais de Segurança Pública e Defesa</title>
-  <link>https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/area/seguranca-publica-e-defesa/</link>
+  <link>https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/</link>
   <atom:link href="https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/feeds/area-seguranca-publica-e-defesa.xml" rel="self" type="application/rss+xml"/>
   <description>Editais com inscrições abertas ou previstas (editais de Segurança Pública e Defesa), com link para a fonte oficial. Confirme sempre no edital oficial.</description>
   <language>pt-BR</language>
   <ttl>720</ttl>
   <lastBuildDate>Sat, 31 Oct 2026 15:00:00 GMT</lastBuildDate>
-  <item>
-    <title>Senasp - Programa Brasil Contra o Crime Organizado – Eixos 1, 2, 3 e 5 – Fiis — Ministério da Justiça e Segurança Pública</title>
-    <link>https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/senasp-programa-brasil-contra-o-crime-organizado-eixos-1-2-3-e-5-fiis-1055947/</link>
-    <guid isPermaLink="true">https://helloliueunice.github.io/Plataforma-Brasil-Brasileiro/editais/senasp-programa-brasil-contra-o-crime-organizado-eixos-1-2-3-e-5-fiis-1055947/</guid>
-    <pubDate>Fri, 17 Jul 2026 15:00:00 GMT</pubDate>
-    <category>Segurança Pública e Defesa</category>
-    <category>Governo do estado</category>
-    <description>Programa Transferegov 3000020260002. valor não informado pela fonte · Governo do estado · inscrições de 20/07/2026 a 31/12/2026. Este programa, regulamentado pela Portaria MJSP nº 1255/2026, destina-se à apresentação, pelos Estados e pelo Distrito Federal, de propostas de investimentos em infraestrutura social na área de segurança pública, no âmbito da linha de financiamento para operações reembolsáveis do Fundo de Investimento em Infraestrutura Social (FIIS).a SENASP avaliará as propostas de investimentos que se enquadrem nas iniciativas dos seguintes eixos temáticos:Eixo 1: Enfrentamento do tráfico de armas, munições e explosivos;Eixo 2: Asfixia financeira do crime organizado;Eixo 3: Ampliação das taxas de esclarecime</description>
-  </item>
+
 </channel>
 </rss>

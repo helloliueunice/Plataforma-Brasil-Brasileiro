@@ -628,5 +628,26 @@
     "de": null,
     "para": "00352020250007 - Defesa Agropecuária - Produção do Morango",
     "em": "2026-12-31"
+  },
+  {
+    "id": 1056045,
+    "campo": "novo",
+    "de": null,
+    "para": "Fomento ao Setor Agropecuário - Propostas Voluntárias",
+    "em": "2027-01-01"
+  },
+  {
+    "id": 1056079,
+    "campo": "novo",
+    "de": null,
+    "para": "Programa Nacional de Estradas Rurais - PRONER",
+    "em": "2027-01-01"
+  },
+  {
+    "id": 1056107,
+    "campo": "novo",
+    "de": null,
+    "para": "Fomento ao Setor Agropecuário - Proposta Voluntária - Obras de Fomento",
+    "em": "2027-01-01"
   }
 ]
