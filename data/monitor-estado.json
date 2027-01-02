@@ -1786,94 +1786,94 @@
       "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiaFTNWpUsVVHYFWHWDw8\"}"
     },
     "https://www.facepe.br/wp-content/uploads/2025/11/2025.10.31_Transforma_PE_Adendo_2.pdf": {
-      "em": "2027-01-01",
+      "em": "2027-01-02",
       "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CidxGKAPr3DVL2ZCwhWEf\"}"
     },
     "https://www.facepe.br/wp-content/uploads/2025/10/ENQUADRAMENTO_Transforma-PE.pdf": {
-      "em": "2027-01-01",
+      "em": "2027-01-02",
       "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CidxGLmt772471UCxoxmw\"}"
     },
     "https://www.faperj.br/rp/downloads/Edital_FAPERJ_N%C2%BA_43_2026_%E2%80%93_Programa_Luiz_Pinguelli_Rosa_de_Apoio_%C3%A0_Mobilidade_e_Instala%C3%A7%C3%A3o_de_Pesquisadores_Origin%C3%A1rios_de_Regi%C3%B5es_em_Conflito_ou_Refugiados_-_4%C2%AA_edi%C3%A7%C3%A3o_-_2027-2028.pdf": {
-      "em": "2027-01-01",
+      "em": "2027-01-02",
       "fonte": "faperj",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CidxFwRBjbB2cMhRtFwBu\"}"
     },
     "https://fapes.es.gov.br/media/Editais/edital-fapes-no-32-2026-profix-es-2027-assinado.pdf?v=1798640719580": {
-      "em": "2027-01-01",
+      "em": "2027-01-02",
       "fonte": "fapes",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CidxG694oBb3LgdkmttYY\"}"
     },
     "https://www2.facepe.br/wp-content/uploads/2026/12/Edital_42_2026_Pernambuco-Sichuan.docx.pdf": {
-      "em": "2027-01-01",
+      "em": "2027-01-02",
       "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 2
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CidxGCdjBfvVy6YTdoike\"}"
     },
     "https://www2.facepe.br/wp-content/uploads/2026/12/Edital-41_2026_PBFP_final.pdf": {
-      "em": "2027-01-01",
+      "em": "2027-01-02",
+      "fonte": "facepe",
+      "resultado": "erro-definitivo",
+      "erro": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CidxGENuvwpWrqbPi36dY\"}"
+    },
+    "https://www.facepe.br/wp-content/uploads/2025/05/2025.05.27-Transforma-PE-Atualizado-em-2025.06.03.pdf": {
+      "em": "2027-01-02",
       "fonte": "facepe",
       "resultado": "erro",
       "tentativas": 2
     },
-    "https://www.facepe.br/wp-content/uploads/2025/05/2025.05.27-Transforma-PE-Atualizado-em-2025.06.03.pdf": {
-      "em": "2027-01-01",
-      "fonte": "facepe",
-      "resultado": "erro",
-      "tentativas": 1
-    },
     "https://www2.facepe.br/wp-content/uploads/2026/07/Prorrogacao_Cronograma_Rodada_3___Edita.025___Transforma_PE.pdf": {
-      "em": "2027-01-01",
+      "em": "2027-01-02",
       "fonte": "facepe",
       "resultado": "erro",
-      "tentativas": 1
+      "tentativas": 2
     },
     "https://www2.facepe.br/wp-content/uploads/2026/05/Transforma_PE_Adendo_3_Final-1.pdf": {
-      "em": "2027-01-01",
+      "em": "2027-01-02",
       "fonte": "facepe",
       "resultado": "erro",
-      "tentativas": 1
+      "tentativas": 2
     },
     "https://www.facepe.br/wp-content/uploads/2026/01/Transforma_PE_2_Rodada_Enquadramento_da_Inscricao_.pdf": {
-      "em": "2027-01-01",
+      "em": "2027-01-02",
       "fonte": "facepe",
       "resultado": "erro",
-      "tentativas": 1
+      "tentativas": 2
     },
     "https://www.facepe.br/wp-content/uploads/2026/01/2025-12-12.pdf": {
-      "em": "2027-01-01",
+      "em": "2027-01-02",
       "fonte": "facepe",
       "resultado": "erro",
-      "tentativas": 1
+      "tentativas": 2
     },
     "https://www.facepe.br/wp-content/uploads/2025/10/DOC-20251030-WA0113..pdf": {
-      "em": "2027-01-01",
+      "em": "2027-01-02",
       "fonte": "facepe",
       "resultado": "erro",
-      "tentativas": 1
+      "tentativas": 2
     },
     "https://www.facepe.br/wp-content/uploads/2026/01/ENQUADRAMENTO_Transforma-PE.pdf": {
-      "em": "2027-01-01",
+      "em": "2027-01-02",
       "fonte": "facepe",
       "resultado": "erro",
-      "tentativas": 1
+      "tentativas": 2
     },
     "https://www.facepe.br/wp-content/uploads/2025/08/prorroga%C3%A7%C3%A3o-transforma-pe.pdf": {
-      "em": "2027-01-01",
+      "em": "2027-01-02",
       "fonte": "facepe",
       "resultado": "erro",
-      "tentativas": 1
+      "tentativas": 2
     },
     "https://www.facepe.br/wp-content/uploads/2025/06/2025.06.03-Transforma-PE-Adendo-1.pdf": {
-      "em": "2027-01-01",
+      "em": "2027-01-02",
       "fonte": "facepe",
       "resultado": "erro",
-      "tentativas": 1
+      "tentativas": 2
     }
   },
   "paginas": {
@@ -2007,6 +2007,16 @@
     }
   },
   "execucoes": [
+    {
+      "em": "2027-01-02",
+      "fontes": 14,
+      "linksNovos": 69,
+      "candidatos": 0,
+      "descartados": 0,
+      "erros": 19,
+      "pulados": 0,
+      "chamadasApi": 15
+    },
     {
       "em": "2027-01-01",
       "fontes": 14,
@@ -2291,16 +2301,6 @@
       "em": "2026-12-04",
       "fontes": 14,
       "linksNovos": 47,
-      "candidatos": 0,
-      "descartados": 0,
-      "erros": 19,
-      "pulados": 0,
-      "chamadasApi": 15
-    },
-    {
-      "em": "2026-12-03",
-      "fontes": 14,
-      "linksNovos": 45,
       "candidatos": 0,
       "descartados": 0,
       "erros": 19,
