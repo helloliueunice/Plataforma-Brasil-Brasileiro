@@ -1,8 +1,8 @@
 {
-  "geradoEm": "2027-01-01",
+  "geradoEm": "2027-01-02",
   "fonte": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas",
   "atualizacaoBase": {
-    "data_ultima_atualizacao": "2027-01-01T11:25:52"
+    "data_ultima_atualizacao": "2027-01-02T11:31:35"
   },
   "editais": []
 }
